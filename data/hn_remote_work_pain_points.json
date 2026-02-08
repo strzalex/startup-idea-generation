@@ -1,0 +1,1083 @@
+{
+  "scraped_at": "2026-02-08T17:36:35.677453",
+  "total_pain_points": 118,
+  "keywords_searched": [
+    "remote work",
+    "working remotely",
+    "distributed team",
+    "work from home",
+    "WFH",
+    "async communication",
+    "remote collaboration",
+    "remote meeting",
+    "timezone",
+    "home office",
+    "remote management",
+    "virtual team",
+    "remote culture"
+  ],
+  "pain_points": [
+    {
+      "text": "SEEKING WORK<p>Remote: yes<p>Location: anywhere (US). I am currently just outside of Sacramento, but for a modest cost-of-living adjustment I will move on-site for the duration.<p>For $5000&#x2F;mo., up to 3 months, I can give your project or business a shot in the arm. I have 20 years of professional experience in multiple aspects of IT, including software development, systems administration, and lots of troubleshooting. I have been programming for almost 30 years now, in everything from COBOL on mainframes to 68k assembly to web development on the LAMP stack. I am currently strongest on PHP&#x2F;Javascript&#x2F;MySQL for software development, but I wouldn&#x27;t mind switching gears for a while and it won&#x27;t take me long to get up to speed on whatever your technology stack is.<p>I&#x27;m no good at mobile development, but I can do anything else. (Linux systems administration, bug closing or refactoring on big complicated software projects, reverse-engineering opaque database formats, building a windowed UI in Javascript from scratch ... I&#x27;ve done all that.)<p>I&#x27;m at my best when gluing together uncooperative systems or getting software to do things it wasn&#x27;t intended to do. I&#x27;ve spent most of my years working in the back corners of places that were struggling with serious software issues, so I don&#x27;t have an amazing portfolio or github profile (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;robsheldon\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;robsheldon</a>). Bad news for me, good news for you: you can get a senior-level developer for cheap.<p>Contact me at rob@associatedtechs.com for more information. I&#x27;m pretty forthright about what I can and can&#x27;t do, so tell me what&#x27;s got your business or project stuck and I&#x27;ll tell you if I can un-stuck it.",
+      "author": "thaumaturgy",
+      "created_at": "2015-08-03T16:36:33Z",
+      "story_title": "Ask HN: Freelancer? Seeking freelancer? (August 2015)",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9997466",
+      "points": 0
+    },
+    {
+      "text": "Does anyone have any experience with a company like Giant or similar? Do they allow contractors who remote work?",
+      "author": "colinramsay",
+      "created_at": "2015-07-31T09:38:25Z",
+      "story_title": "Becoming a contractor programmer in the UK",
+      "story_url": "https://github.com/tadast/switching-to-contracting-uk/tree/formationsfactory",
+      "comment_url": "https://news.ycombinator.com/item?id=9980788",
+      "points": null
+    },
+    {
+      "text": "I 100% agree. Remote working has really only worked for the past 5-10 years (probably less than 10).<p>Async chat tools, file sharing, conference calls, video chats, etc. are the lifeblood of communication at remote companies. Without those tools it&#x27;s very hard to make remote working work.<p>People who say remote work doesn&#x27;t work often times still rely on things like email...that&#x27;s just not how it works. If you&#x27;re communicating internally via email you&#x27;re doing it wrong.<p>That&#x27;s not to say tools define remote culture, but they certainly help reinforce it.",
+      "author": "ryanSrich",
+      "created_at": "2015-07-30T17:24:35Z",
+      "story_title": "Bay Area Living in Shipping Containers",
+      "story_url": "http://www.bloomberg.com/news/articles/2015-07-30/wharton-grad-s-got-a-tiny-illegal-solution-to-bay-area-housing",
+      "comment_url": "https://news.ycombinator.com/item?id=9976473",
+      "points": null
+    },
+    {
+      "text": "I do understand the desire for co-located teams up to a certain point. Today, I certainly work outside an office more than inside. That said, I have a lot of trouble seeing how remote work would have been a net positive when I was starting out. Admittedly, technologies we had available for communication weren&#x27;t as good then but that part of my career was so dominated by F2F interactions that it&#x27;s hard to imagine I would have been as effective as a remote worker. (I was a product manager for mostly system hardware.)",
+      "author": "ghaff",
+      "created_at": "2015-07-30T17:17:55Z",
+      "story_title": "Bay Area Living in Shipping Containers",
+      "story_url": "http://www.bloomberg.com/news/articles/2015-07-30/wharton-grad-s-got-a-tiny-illegal-solution-to-bay-area-housing",
+      "comment_url": "https://news.ycombinator.com/item?id=9976431",
+      "points": null
+    },
+    {
+      "text": "That&#x27;s a decent interview process, provided the focus of the code review and the coding exercise is collaborative in nature. When I interviewed at IFTTT, they did their live coding exercise especially well. I never felt like I was being given an arbitrary pop quiz. It was a series of actual problems you might face on the job (a bunch of string replacement scenarios, if I remember correctly). The environment was more akin to pair programming with a remote co-worker than an interview. Instead of strictly evaluating and overlooking, my interviewer worked through the problem with me and even wrote part of the code. I didn&#x27;t make it past that first live coding exercise, either. They wanted someone with deep JS knowledge and mine didn&#x27;t go deep enough. They were honest and respectful, even when delivering a rejection. If I ever decided to move back to SF, I wouldn&#x27;t hesitate to interview with them again.<p><i>Sleep and balance was important to the team</i> ... <i>but we didn&#x27;t find a good way to surface it in the description.</i><p>That&#x27;s a tough one. Any company you ask will say they&#x27;re great on work&#x2F;life balance. What else are they going to say? &#x27;No, we&#x27;re going to work you 80 hours a week every week. If we ever hit crunch mode, say goodbye to your weekends!&#x27; The only thing I can think of is to show them that everybody goes home at 5pm by having the 3&#x2F;4 day onsite start later in the day and end at the same time everybody goes home. It also gives the added benefit of allowing the interviewee to interact with everybody as a group.<p><i>front-end devs who can pull together jQuery but have never deployed their own code</i><p>For what it&#x27;s worth, that&#x27;s pretty standard in web development. I&#x27;ve deployed code through beanstalk or jenkins, but devops sets that up. I&#x27;ve also deployed side projects to my own servers, but that&#x27;s a whole different ball of wax compared to deploying to a corporate data center with load balancers. I wouldn&#x27;t trust a frontend jquery guy to set up those kinds of deploy environments. It&#x27;s a completely different discipline and field.",
+      "author": "PopeOfNope",
+      "created_at": "2015-07-30T11:11:47Z",
+      "story_title": "As Tech Booms, Workers Turn to Coding for Career Change",
+      "story_url": "http://www.nytimes.com/2015/07/29/technology/code-academy-as-career-game-changer.html",
+      "comment_url": "https://news.ycombinator.com/item?id=9974201",
+      "points": null
+    },
+    {
+      "text": "I felt similarly incredulous when we first started searching. I&#x27;ll add some details for color.<p>Our hiring needs didn&#x27;t feel too crazy to me. We were a multi-million dollar a year e-commerce shop, I was the first in-house technical hire, and we wanted to expand the team for personnel redundancy.<p>Ideally, we wanted someone who would be capable of running a business-critical website. On the technical side, I was hoping for a full stack of skills (top to bottom web app security, server ops, managing technical vendor relationships and integrating third-party modules, zero downtime rollouts, performance and architecture, metrics&#x2F;instrumentation, and fully-independent backend and HTML&#x2F;CSS&#x2F;JS skills to build a secure and pixel-perfect feature beginning to end). Plus, we wanted an early technical hire to be able to work the indirectly technical parts, including technical hiring, capacity planning, and expectations management.<p>None of this felt to me like we were asking for something crazy unreasonable, but you don&#x27;t learn a good enough coverage of this to independently steer a ship of this scale until a few years on the job. You can learn bits and pieces on the fly with the documentation around, but it&#x27;s both risky and slow. Given the hiring climate, it was a risk we ending up being comfortable taking, but it fell short of what would be ideal.<p>In response to some remarks about adjusting our expectations (remote work, higher salary), our particular situation was not doable for remote---there was zero 100% remote staff among 30+ FTEs and none of our workflow was set up for it---although I wish I had influenced the organization of work in more formative stages of the company to optimize more for remote given the personnel advantages. Regarding salary, it&#x27;s very hard to increase salary past $150k+ because I found it very hard to publicize it in a way that meaningfully increased the quality of candidates we found entering our funnel. I wish there were a job site for &quot;will pay very well above market for strong candidates&quot;.",
+      "author": "cairo140",
+      "created_at": "2015-07-28T22:19:42Z",
+      "story_title": "As Tech Booms, Workers Turn to Coding for Career Change",
+      "story_url": "http://www.nytimes.com/2015/07/29/technology/code-academy-as-career-game-changer.html",
+      "comment_url": "https://news.ycombinator.com/item?id=9964934",
+      "points": null
+    },
+    {
+      "text": "There is definitely a market for this, especially in a city like Manhattan where business rate hotels are hard to come by and can be inconveniently located compared to an AirBnB. When we have remote workers come visit us we put them up in an AirBnB that is a 5-minute walk from the office to get better, more spacious accommodations than a hotel for under $200 (which is for an entire apartment, not just a room). And who needs room service when you have Seamless, Postmates, Caviar, etc.<p>The only downside to AirBnB is the lack of daily housekeeping. Maybe there is room for a 3rd party service that caters exclusively to AirBnB hosts to provide regular housekeeping.<p>That all said, I&#x27;m not sure what this &quot;Business Travel&quot; service provides that you can&#x27;t get from a regular booking. Is this just a shared AirBnB account for teams? Are there special business rates or liability insurance policies associated with it? This page does a fairly poor job of explaining the merits of creating a business account with them.",
+      "author": "kapnobatairza",
+      "created_at": "2015-07-20T20:54:33Z",
+      "story_title": "Airbnb Business Travel",
+      "story_url": "https://www.airbnb.com/business/signup",
+      "comment_url": "https://news.ycombinator.com/item?id=9919002",
+      "points": null
+    },
+    {
+      "text": "A very interesting proposition! I am thrilled to see this kind of model come to life.<p>&gt; Selected teams are strongly encouraged to move to the Bay Area for the program, but it\u2019s not required.<p>I wish it wasn&#x27;t so strongly encouraged. To move anywhere on a whim for 8 weeks is crazy to me, especially since the processes and tools for remote work are so readily available. It&#x27;s becoming increasingly important to know and understand how to work with team members and stake holders all over the globe, so why not encourage that mindset from the very beginning?",
+      "author": "colinbartlett",
+      "created_at": "2015-07-20T17:32:16Z",
+      "story_title": "YC Fellowship",
+      "story_url": "http://blog.ycombinator.com/yc-fellowship",
+      "comment_url": "https://news.ycombinator.com/item?id=9917593",
+      "points": 0
+    },
+    {
+      "text": "There is a ton of analysis in this post about what went wrong. As someone who runs a service marketplace business, I know how hard it is scale this type of business (scaling quality, managing a remote workforce, supply churn, repeat usage and all the other things...). The founders had worked long and hard to succeed (knowing them first hand). They also happen to be incredibly nice people - always willing to help others. All the best to Adora &amp; Aaron. I look forward to seeing what you launch next!",
+      "author": "artag",
+      "created_at": "2015-07-17T21:52:41Z",
+      "story_title": "Homejoy says goodbye",
+      "story_url": "http://blog.homejoy.com/homejoy-says-goodbye/",
+      "comment_url": "https://news.ycombinator.com/item?id=9905573",
+      "points": null
+    },
+    {
+      "text": "It is hard to know if remote working can be made to work at scale - my feeling is it could once we reach a certain bandwidth, but we are few years out for this.<p>Online socialising is really important. I lived in a small city in Australia for 7 years and the only way I could mentally survive it was via access to the internet - 10 years earlier and there is no way I could have lived there. I do share you lack of interest in social media though.<p>I have more than two sets of costs - I have three boys! I have been waiting for real estate to crash for years and every time I think it can\u2019t get any higher something comes along to kick it even higher. I know at some point it will stop rising, but when it does it won\u2019t be pleasant.",
+      "author": "danieltillett",
+      "created_at": "2015-07-17T05:02:50Z",
+      "story_title": "Coworking goes micro, extending into the homes of sharing-economy enthusiasts",
+      "story_url": "http://www.bloomberg.com/news/articles/2015-07-16/these-companies-think-you-ll-pay-for-time-at-a-stranger-s-kitchen-table",
+      "comment_url": "https://news.ycombinator.com/item?id=9901334",
+      "points": null
+    },
+    {
+      "text": "We do use Slack and it certainly helps. However, we invariably find that there is a certain inertia to reach out via video among some devs or wait until the person is in office to hash out a problem. It may just be because we don&#x27;t have anyone 100% remote on the team and hence expectations aren&#x27;t set. Also, in an open office plan, talking over video at your desk can becoming annoying to the person sitting next to you, which means grabbing a conf room. I&#x27;m just saying it depends on the personality of the developer in how she&#x2F;he handles working with a remote worker.",
+      "author": "blizkreeg",
+      "created_at": "2015-07-15T17:54:23Z",
+      "story_title": "Work for a remote culture",
+      "story_url": "http://www.higginsninja.net/Blog/work-for-a-remote-culture/",
+      "comment_url": "https://news.ycombinator.com/item?id=9892914",
+      "points": null
+    },
+    {
+      "text": "Agreed. And actually, there&#x27;s plenty of case studies and efficiency research on this subject.<p>What it really comes down to is:<p>Get the right team of remote workers together, provide the right tools, and apply the right policies and you can give yourself a great market advantage.<p>But it&#x27;s exceptionally hard to satisfy all those dependencies.<p>Many individuals aren&#x27;t nearly as effective in remote positions, and many more might be effective with some practice but don&#x27;t actually have the experience required to do it well yet. Paying for their inefficiency while they learn the ropes of remote work is a dangerous and competitiveness-risking bet, especially if they never even quite manage to figure it out.<p>Tools and policies are a whole other issue, as those not only need to be identified but they need to suit the team that you assemble and put constraints on who else can join that team. Not every toolset and not every policy is a good fit for every worker, remote or not -- and it&#x27;s much more important that they are for remote workers.<p>So at the end of the day, you absolutely CAN have a great company that works remotely and there are many out there. But it&#x27;s not reasonable to suggest that many or every company can see benefits from it any time soon.",
+      "author": "ta119a08",
+      "created_at": "2015-07-15T16:36:49Z",
+      "story_title": "Work for a remote culture",
+      "story_url": "http://www.higginsninja.net/Blog/work-for-a-remote-culture/",
+      "comment_url": "https://news.ycombinator.com/item?id=9892314",
+      "points": null
+    },
+    {
+      "text": "Look, I get that working remotely is good for many workers, but let&#x27;s admit that&#x27;s why we&#x27;re doing it instead of pretending it&#x27;s about &quot;getting a leg up on competition&quot;.<p><i>&gt; They prioritize communication and collaboration by necessity</i><p>This is exactly what remote culture <i>doesn\u2019t</i> do. A remote culture inherently has decided that being off-site is more important to them than being able to communicate and collaborate quickly and easily.<p><i>&gt; It is easy to reach out for help</i><p>Easier than standing up and asking for help over the cubicle wall? No.<p>I can see how the increased difficulty of communication could be arguably a better thing, but let\u2019s not pretend it\u2019s easier.<p><i>&gt; There is a lot less wasted communication</i><p>This is true, but it\u2019s balanced by the fact that the non-wasted communication costs a whole lot more. And I think it\u2019s also an overstated claim: just because you can refer back to your communication doesn\u2019t mean anyone actually can find the communications or actually does go back and refer to it.<p><i>&gt; There is a lot less posturing</i><p>I can see how this is annoying, but I\u2019m not sure how this relates to a claim of productivity. In the end, I\u2019m not sure presenting ideas with logic is actually the best way to do things: often I\u2019d rather just do what the best doers on the team suggest, with or without justification. The best plan is the one that gets the job done quickly and with quality, even if it\u2019s one that\u2019s hard to justify logically beforehand. Requiring logical justification for things means that you prioritize the talk of people who talk well over the intuition of people who are actually good at their jobs. It\u2019s worth noting that posturing tends to be most effective for people who are respected by their teammates, which tends to correlate with being good at your job in technical fields. Posturing evolved as a behavior for a reason, and I\u2019d not be so quick to discard it.<p>Also, there\u2019s an apparent contradiction between &quot;Even if we are over-communicating, it is okay, because we aren&#x27;t forcing a squadron of employees to sit in a meeting room pretending to be interested.\u201d and &quot;I have to believe that it has something to do with the fact that most of the effective communication is either written, or is done in large meetings where lots of people are watching.\u201d Either your meetings are larger or they aren\u2019t; don\u2019t pick whichever fits the point you\u2019re trying to make.<p><i>&gt; There is often a higher caliber of workers</i><p>Uh, okay. If we\u2019re allowed to make vague unjustified claims, I guess I can just counter with, \u201cRemote work tends to lead to unhealthier workers because they don\u2019t go outside\u201d.<p><i>&gt; You get a huge portion of your life back</i><p>This is also a pretty unjustified claim. When I worked from home I found that it was a lot harder to \u201cturn off\u201d when my workday was done.<p>Citing commute times is a good justification for living near where you work, not necessarily for working remotely. I\u2019m a 25 minute train ride from my work, and having an excuse to get up and go out is pretty good for me in general.",
+      "author": "copsarebastards",
+      "created_at": "2015-07-15T16:13:27Z",
+      "story_title": "Work for a remote culture",
+      "story_url": "http://www.higginsninja.net/Blog/work-for-a-remote-culture/",
+      "comment_url": "https://news.ycombinator.com/item?id=9892129",
+      "points": null
+    },
+    {
+      "text": "They&#x27;re are many downfalls with working remote. In the past year of being remote I&#x27;ve found that it can be very difficult to pick up on the attitude of a co-worker or boss. It also can make difficult conversations not go so well. People will also avoid having to have face to face conversations because they don&#x27;t like confrontation. I like working remote, but I also think it&#x27;s important that a &quot;connection&quot; be built with your co-workers and sometimes that just only partially happens over chat and hang outs.",
+      "author": "grumps",
+      "created_at": "2015-07-15T16:07:54Z",
+      "story_title": "Work for a remote culture",
+      "story_url": "http://www.higginsninja.net/Blog/work-for-a-remote-culture/",
+      "comment_url": "https://news.ycombinator.com/item?id=9892086",
+      "points": null
+    },
+    {
+      "text": "I agree with you. My experience with remote work has been touch-and-go, but it always helps when team members are mutually willing to communicate over the phone. Effective back-and-forth over email seems to be a rare skill. No matter how much time you put into refining a message, it is only ever one piece of a conversation. If there is more to say than just &quot;Do this,&quot; or &quot;I have done that&quot;\u2014if you need a back-and-forth\u2014all email does is stretch the dialogue out. Answers come more slowly, and often as incompletely. And, as you say, tone is very hard to get right over email. I&#x27;m sure I&#x27;ve read at least a couple articles on HN about the tendency to read aggressiveness into concise emails.",
+      "author": "boken",
+      "created_at": "2015-07-15T16:00:09Z",
+      "story_title": "Work for a remote culture",
+      "story_url": "http://www.higginsninja.net/Blog/work-for-a-remote-culture/",
+      "comment_url": "https://news.ycombinator.com/item?id=9892036",
+      "points": null
+    },
+    {
+      "text": "On the other hand, it is annoying to be one of the people on site with a remote team in an environment where other divisions are not remote.  In some cases you become the person that gets interrupted all the time while the remote workers get to be <i>productive</i>.",
+      "author": "progmanal",
+      "created_at": "2015-07-15T15:45:10Z",
+      "story_title": "Work for a remote culture",
+      "story_url": "http://www.higginsninja.net/Blog/work-for-a-remote-culture/",
+      "comment_url": "https://news.ycombinator.com/item?id=9891920",
+      "points": null
+    },
+    {
+      "text": "I would love to see more (any?) tech co-ops. I was thinking that a small(-ish) consulting firm would work well.<p>Co-ops are hard to get off the ground. A big part can be start-up costs. Software engineering is nice because you need relatively small amounts to start. Could even begin as a few people working remotely. Start getting some work, rent an office, bring on more engineers, share profits equitably, rinse and repeat.",
+      "author": "adultSwim",
+      "created_at": "2015-07-20T14:23:01Z",
+      "story_title": "Ask HN: Working in a tech co-op",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9916201",
+      "points": 0
+    },
+    {
+      "text": "+1 for working remotely in Mountain View.<p>As a new resident, I wish I were living somewhere else and working remotely.",
+      "author": "wpeterson",
+      "created_at": "2015-07-15T22:14:51Z",
+      "story_title": "Thanks Pivotal, Hello Redis Labs",
+      "story_url": "http://antirez.com/news/91",
+      "comment_url": "https://news.ycombinator.com/item?id=9894384",
+      "points": 0
+    },
+    {
+      "text": "It is an advantage. But it isn&#x27;t without disadvantages. Not everyone thrives in a distributed environment and it is hard to do certain type of work (brainstorming, very interactive requirements and design work, for example) in a remote only setting. It is also harder to build good team spirit, when you don&#x27;t hang out together. It is possible, but it isn&#x27;t a no-brainer even when you look at all the advantages. We have a hybrid model with a lot of us focused in hubs, but working remotely part of the time now.",
+      "author": "bjelkeman-again",
+      "created_at": "2015-07-15T17:42:06Z",
+      "story_title": "Work for a remote culture",
+      "story_url": "http://www.higginsninja.net/Blog/work-for-a-remote-culture/",
+      "comment_url": "https://news.ycombinator.com/item?id=9892828",
+      "points": null
+    },
+    {
+      "text": "Loved the photo&#x27;s caption of the &quot;laptop brigade&quot;, lol.<p>If there&#x27;s a point where a significant portion of a community become knowledge workers, then it would be advantageous for local coffee shops to adapt to a co-working atmosphere. It wouldn&#x27;t surprise me if a chain such as Starbucks did something like this in the future.<p>When I was working remotely and in-between jobs, I regularly squatted and rotated through coffee shops in town. What sucked about this though was several things: buying food&#x2F;coffee out of guilt because it seemed like the right thing to do, constantly packing-up and unpacking your gear when going to the restroom, holding your bladder in as long as possible because it&#x27;s an annoying and expensive context-switch to tend to one&#x27;s biological functions, and uncomfortable seating which isn&#x27;t meant for prolonged use.<p>Coffee shops in college towns will mostly be immune to this because it&#x27;s simply how students live and work. Au Coquelet and People&#x27;s Coffee in Berkeley come to mind. Talk about laptop brigades! The Berkeley Public Library wasn&#x27;t so bad either, and they had free Wifi.<p>Nowadays, co-working spaces seem to be popping up everywhere now. Even where I&#x27;m at now in Lancaster, PA, which isn&#x27;t exactly a tech hotbed, there are already 3 co-working spaces. I&#x27;m at the point now where coffee shop squatting is just too much of a hassle and would rather pay to have a quiet working environment that forces productivity, provides a solid Internet connection, offers decent amenities, and offers controlled access so I don&#x27;t have to worry about getting my laptop stolen when stepping away from the desk.",
+      "author": "milhous",
+      "created_at": "2015-07-09T03:08:34Z",
+      "story_title": "Did you buy that latte 2 hours ago? Think about leaving the coffee shop",
+      "story_url": "http://www.washingtonpost.com/lifestyle/style/you-ordered-that-latte-two-hours-ago-think-about-leaving-the-coffee-shop/2015/07/08/caa597bc-19ef-11e5-bd7f-4611a60dd8e5_story.html",
+      "comment_url": "https://news.ycombinator.com/item?id=9855972",
+      "points": null
+    },
+    {
+      "text": "Not surprised at all that this trend is starting to get big enough for news outlets to finally notice.<p>Only once I moved to small town did I realize how much my quality of life was degraded by the long commutes, the over crowding, and the general scramble for access. Now I have 10min commute, up to 20min driving for any errands or shopping, and can&#x27;t imagine moving back to the traffic jungles of a major city anytime soon. Especially since an average large townhouse in my neighborhood goes for $250K  compared to $400-600K in Chicago.<p>It used to be that in small town America the only decent technology job you could get is by working remotely, or through the local university. Perhaps I got very lucky, but my current company[1] works with the biggest global companies, and I get to ship more software and work with much more diverse technology (most in the mobile space) than in my previous 10 years combined.<p>All I&#x27;m saying is that if are frustrated with Silicon Valley, or any other big city, don&#x27;t assume that is your only option. I was pleasantly surprised when I landed in Charlottesville, VA.<p>[1] Its called Willowtree, and we are hiring, but I don&#x27;t mean this to be recruiting spam, so look it up if you&#x27;re interested.",
+      "author": "flipgimble",
+      "created_at": "2015-05-22T19:19:35Z",
+      "story_title": "Soaring housing costs forces talent to flee Silicon Valley",
+      "story_url": "http://www.cnbc.com/id/102697372",
+      "comment_url": "https://news.ycombinator.com/item?id=9590405",
+      "points": null
+    },
+    {
+      "text": "I&#x27;ve been involved in hiring non-local people and doing the paperwork to get the visa.<p>1) Yes, there are many, many companies who have difficulty finding good talent locally and are forced to look at the international market for talent.<p>2) Yes, they can get a visa for you if you are good enough (see below)<p>3) As others have said, remote working from your own country is definitely a possibility.  I do it from Japan (and work very strange hours so that I can work with others in the UK).  Working remotely is a skill in itself.  If you are interested in influencing process (and it seems that you are), then I would recommend staying away from remoting unless the rest of the team is also remote.  If you can go with the flow and just write code no matter which way the process goes, then remote development may be for you.  The main problem with influencing others remotely is that you don&#x27;t end up in the right conversations at the right time.<p>If you try to get someone to sponsor a visa for you, the main issue is: are you good enough?  The rules for sponsoring visas depends on the country, but as there is a world wide shortage of good programmers, you are likely to find <i>someone</i> willing to hire you (especially if you aren&#x27;t picky about where you go).  As others have said, English is the language used generally, but if you wrote the above yourself, then I think your English is probably fine.<p>You should consider whether or not <i>someone</i> hiring you is good enough for you.  Although I don&#x27;t know exactly what is causing your problem in your current job, &quot;I feel like I&#x27;m at a dead end because we do thing in a crappy way and nobody will listen to me&quot; is a <i>very</i> common situation in many companies.<p>Assuming you want to &quot;do thing right&quot; (according to your own definition of &quot;right&quot;), it means you have to be a bit more picky about where you work.  Your main hurdle is to show that you have skills that they couldn&#x27;t find in their home market.<p>As you mentioned JS, here&#x27;s the kind of thing that I mean:<p>Level 1: I can write basic front end code that uses jQuery to get things done.  I have written a few functions on my own, but mostly copy and paste things from Stack Overflow.<p>Level 2: I can write dynamic front end web applications using one or more frameworks.  I can use these frameworks fluently, but rarely go outside of them.<p>Level 3: I write code in JS.  If you want, I will use whatever framework you want, but it doesn&#x27;t really matter to me.  I&#x27;m familiar with many styles of programming and can use testing frameworks like Jasmine well.<p>Level 4:  I&#x27;m an expert in JS.  I routinely contribute bug fixes, and features to various libraries.  I write blog posts about how to write better JS applications.<p>Level 5: I am an internationally renown expert in JS.  I maintain one of the really popular frameworks, or I have written books that are popular on the topic.<p>Basically, I can find thousands of JS &quot;programmers&quot; in the Level 1 category.  I don&#x27;t want them, even if they are cheap.<p>We get hundreds of CVs from local people in the Level 2 category.  We might consider a local person for a junior position, but would definitely not go out of our way to bring in someone at that level.<p>Level 3 starts to become interesting and we would probably interview someone who needs a visa.  At this level, though, you have to convince us that you are super talented to make us want to go through the effort and cost of sponsoring you.<p>At level 4, you are demonstrating that you have rare skills and initiative.  Although personally I think it&#x27;s actually a fairly low bar to hit, the number of people who do this kind of thing is really very small.  It&#x27;s nice because we can evaluate your skills to a certain degree before trying to hire you.<p>At level 5, it is trivial for us to sponsor a visa.  We still might not hire you if we think you aren&#x27;t actually a good fit for our team, but I pretty much guarantee that we would eagerly interview you.<p>Of course there are many more things we consider when hiring people, the above is really just the kind of thing we look at with respect to sponsoring a visa.  We just can&#x27;t justify to ourselves or the government that we couldn&#x27;t find someone locally unless there is something obviously special about you.<p>Having said that, you may notice that putting yourself in a Level 4 or even Level 5 position is not something that is outside of your control.  Working in a &quot;dead end&quot; job while you spend your time making yourself more marketable to a worldwide audience is probably not the worst thing you could do in the world.<p>I hope this helps :-)",
+      "author": "mikekchar",
+      "created_at": "2015-05-11T00:15:00Z",
+      "story_title": "Ask HN: If I were your dream hire, would you hire me? I live in Somalia",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9522013",
+      "points": null
+    },
+    {
+      "text": "I had the benefit of taking some time before leaving to build a  client base so I wasn&#x27;t leaving &quot;cold turkey&quot;. Have been living in the developing world and working remotely for nearly four years now and I really enjoy the freedom it has given me.\nSome of the challenges are:<p>1) Being alone all the time can make it hard to maintain motivation<p>2) Having multi-day fights with local ISPs when they randomly cut or throttle my connection (always have a backup mobile dongle)<p>3) In a hot climate, being tied to a laptop doesn&#x27;t do great things for your body. I was previously working on physical construction projects 50% of the time and the other 50% was spent on the computer designing and managing those projects. Now I&#x27;m just on the computer 100% of my working time and find it hard to stay in shape - I find gym&#x27;s unnatural but I have to deal with that in order to stay in shape.<p>4) Not seeing people eye to eye means you have to get good at written communication, fast.",
+      "author": "cconcepts",
+      "created_at": "2015-04-26T09:07:58Z",
+      "story_title": "Ask HN: Those who quit their jobs to travel the world, how did it go?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9441100",
+      "points": null
+    },
+    {
+      "text": "If they are paying you to work on-site, then it makes sense for them to have some say in when that happens, or you might as well have been working remotely. It&#x27;s hard to fault them for wanting to let their own team get a chance to understand the tech, so your project does not become yet another &quot;PoS left by some consultant&quot; that nobody wants to touch.<p>I&#x27;d suggest seeing if perhaps you can reach a compromise where you retain some flexibility, but there&#x27;s a bunch of your hours that are sure to overlap with the office hours (e.g. always be on-site for 3-4 hours around noon). And maybe you&#x27;d even only have to do this part of the week, e.g. mon-wed-fri? With most conflicts, the solution is usually to have both parties answer the question &quot;what are you trying to achieve?&quot; and then working together to find a third solution that satisfies both parties, instead of focusing too much on the schism between the two proposed solutions that the parties had come up with individually.<p>If all this is a big hassle for you then by all means, charge accordingly, and in the future think more about what kinds of gigs you take on and how much face time they are likely to require. Maybe &#x27;remote only&#x27; is a better fit for you?",
+      "author": "m12k",
+      "created_at": "2015-04-20T13:10:35Z",
+      "story_title": "Ask HN: Ok to ask retainer fee for being avail during office hours?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9407779",
+      "points": 0
+    },
+    {
+      "text": "There was a previous discussion about fully distributed teams here: <a href=\"https://news.ycombinator.com/item?id=3976819\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=3976819</a><p>It sounds as though you&#x27;re doing a partially distributed team though, which is hard to do correctly. You basically have to treat the remote workers same as a remotely-managed multi-site team, except a site has only 1 worker. You have to worry about any resulting politics and the remote worker(s) getting marginalized and upper management thinking &quot;If they&#x27;re not present they must not be important to the payroll&quot;. That decision made informally during free bagel friday? They haven&#x27;t heard about it.<p>One way I&#x27;ve heard it put is that everyone in the office now works in a corporate branded internet cafe, and should assume they&#x27;re working fully remotely. That means more written artifacts about decisions and design.<p>From my own experiences, similar timezones work best. If you&#x27;re in the US and your coworkers 12-13 hour different from you, it&#x27;s going to be difficult if you&#x27;re the only person holding everything together without some working hour modifications from either side.<p>For the technical issues, you need a realtime and asynchronous communication component. Chat and email works fine for this, though you can also do an audio&#x2F;video chat.",
+      "author": "caw",
+      "created_at": "2015-03-13T13:00:34Z",
+      "story_title": "Ask HN: What Can Distributed Software Development Teams Learn from FLOSS?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9196872",
+      "points": null
+    },
+    {
+      "text": "Contemporary software development team management practices work because they are fundamentally people centric. As soon as the schedule becomes the goal...and to me this is  what an emphasis on &quot;difficulties iterating quickly&quot; begins to imply...then the process begins sliding toward infinite defects methodology. [1]<p>Different techniques work for different situations. Classic XP isn&#x27;t really defined in terms that lend themselves to distributed teams. It&#x27;s hard to make Scrum practical across nine time zones while still focusing on people.<p>What may make sense is choose a unit of iteration that makes sense for the specific team. There are alternatives to the Sprint [2] as the basic unit. There is no silver bullet.<p>Good luck.<p>[1] As described by Spolsky. <a href=\"http:&#x2F;&#x2F;www.joelonsoftware.com&#x2F;articles&#x2F;fog0000000043.html\" rel=\"nofollow\">http:&#x2F;&#x2F;www.joelonsoftware.com&#x2F;articles&#x2F;fog0000000043.html</a><p>[2] e.g. the feature in feature driven development. <a href=\"http:&#x2F;&#x2F;www.agilemodeling.com&#x2F;essays&#x2F;fdd.htm\" rel=\"nofollow\">http:&#x2F;&#x2F;www.agilemodeling.com&#x2F;essays&#x2F;fdd.htm</a>",
+      "author": "brudgers",
+      "created_at": "2015-05-04T15:12:32Z",
+      "story_title": "Ask HN: How to organize a distributed design team?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9486621",
+      "points": null
+    },
+    {
+      "text": "&quot;As a distributed team with no overhead, Helpful has the luxury of being able charge nothing\u200a\u2014\u200aand if they can get mass distribution it won\u2019t be hard to find channels of monetization.&quot;<p>Haven&#x27;t they been paying attention to all the venture-funded teams that do reach mass distribution but are shuttered because they can&#x27;t find a way to be profitable?  Even a distributed team has overhead ... the team members are covering it instead of the company.  And eventually they&#x27;ll want (deserve) at least a salary.",
+      "author": "smoyer",
+      "created_at": "2015-04-05T11:07:05Z",
+      "story_title": "The story of a product built entirely in public",
+      "story_url": "https://medium.com/@awwstn/a-product-built-in-public-b2937fb54f1d#####",
+      "comment_url": "https://news.ycombinator.com/item?id=9323707",
+      "points": null
+    },
+    {
+      "text": "I love Rails to death and do Big Freaking Enterprise Web App Development in Java all day.<p>A lot of what people identify as pathological is an evolutionary advantage in BFEWAD.  Straight-jacketing the programmer is often a good thing because on a team of 100 programmers in three continents (you might think I exaggerate), including (by my last count) 12 programmers who have less than 3 months of professional experience, we want to make sure the damage done by the least skilled programmer on his worst day is strictly contained.<p>I don't know if Rails scales to that sort of development, to be honest.  The least skilled developer, touching one part of one class at the periphery of the project, is essentially one line of code away from blowing up the entire project.<p>I should know: since I'm the sole Rails programmer at my business, I am by definition the least skilled programmer.  And since I've managed to corrupt the results of my analytics code by making a one-line ill-considered addition to my printing code (which are kept in wildly divergent classes in different packages and namespaced from each other), just because it was not obvious I was altering the global state of the interpreter.  That sort of bug has never happened to me in Java.<p>A lot of techniques which are considered kosher in the Rails community don't scale to large distributed teams really well.  Monkey patching is the obvious example -- if you have two developers who have different understandings of what Array#pack is supposed to do, you're going to run into HELLACIOUS, difficult to debug bugs.  If you do not quickly clue into the fact that Array#pack was redefined in a file you've never seen before that was committed last Tuesday by your most junior developer in the Seoul office, enjoy spending the next several days going over code you swear looks right looking for the error.",
+      "author": "patio11",
+      "created_at": "2009-11-06T06:25:47Z",
+      "story_title": "Thank you, Rails",
+      "story_url": "http://jacobian.org/writing/thank-you-rails/",
+      "comment_url": "https://news.ycombinator.com/item?id=925572",
+      "points": null
+    },
+    {
+      "text": "Whenever someone gives the response you just gave, I wish they would also consider how inefficient the current system of jamming hundreds of developers into small rooms is. Communication with distributed teams is certainly imperfect, but I think that there are bigger drawbacks to hiring an entire team in one place and forcing them all to move there and work in less than ideal conditions.",
+      "author": "ryguytilidie",
+      "created_at": "2015-02-24T18:38:46Z",
+      "story_title": "Cities with High Salary to Cost of Living Ratios for Software Developers",
+      "story_url": "http://tgeonetta.com/cost-of-living-vs-salary-best-cities-for-software-developers-and-engineers/",
+      "comment_url": "https://news.ycombinator.com/item?id=9102587",
+      "points": null
+    },
+    {
+      "text": "I did this for three years as a consultant.  I worked from the home office (US) 3-4 weeks, and then travel to Europe for a one-week co-lo...rinse, repeat.  We grew from 7 people up to 3-4 teams with about 30-40 people.  In the end we had a well-oiled machine.  What made it effective: good engineers, good build, continuous integration, and co-lo whiteboard design sessions (can't say enough about that last one).<p>I wish there was a job board that highlighted companies that use distributed teams and are looking to draw talent without requiring re-location.",
+      "author": "zenocon",
+      "created_at": "2009-10-28T23:50:07Z",
+      "story_title": "Being Successful as a Distributed Team",
+      "story_url": "http://squeejee.com/blog/2009/10/28/being-successful-as-a-distributed-team/",
+      "comment_url": "https://news.ycombinator.com/item?id=909154",
+      "points": null
+    },
+    {
+      "text": "I&#x27;ve been working remotely exclusively for about the past 9 months (before that I have been doing it off and on for about a year and a half), and I think the piece that really strikes a chord with me in this article is the &quot;Communication&quot; section.<p>If you have a clear understanding of what you are building&#x2F;creating then working remotely can be a boon; I think of it as working in some kind of hyper office. I can find times when I am hyper productive with heads down development, or pairing with another developer. What I think is difficult to reproduce are the shared working spaces&#x2F;open-office floor plans.<p>To be specific, I find meaningful collaborative communication to be the most difficult for me. The tips presented here will help, but still leave a lot to be desired. I think one of the hardest things with a distributed team is brainstorming.<p>Maybe it&#x27;s just a tooling thing, for example: I have yet to find a decent digital replacement for a whiteboard. Being able to scribble down idea, then go grab someone and talk through thoughts, erase, redraw, discuss. This all seems way more awkward than it should be online. It seems like a medium that could be much improved digitally, but I have yet to find a tool that really works.<p>I also wish more audio conferencing software supported positional audio. Perhaps this is insane, but I miss being able to overhear other conversations, but I don&#x27;t want them blaring directly in my ear (as if they are standing 6 inches away from ear. I want to be able dynamically group people, and place voices within a virtual spatial domain. Having every voice come from the same &quot;place&quot; is really unnerving for me.",
+      "author": "32bitkid",
+      "created_at": "2015-01-29T16:46:33Z",
+      "story_title": "Remote Working \u2013 3 Year Retrospective",
+      "story_url": "http://blog.jonliv.es/blog/2015/01/14/remote-working-3-year-retrospective/",
+      "comment_url": "https://news.ycombinator.com/item?id=8967222",
+      "points": null
+    },
+    {
+      "text": "Your thoughts as to why the changes came about would have been my own first guesses, without knowing the situation. You are right, it might be a lost cause but I still see a longshot pitch due to the &quot;opportunities&quot; I&#x27;ve seen you describe (e.g. recently occurred, Java productivity vs Ruby productivity, new devs don&#x27;t know Spring, scrapping codebase(s), etc). Some thoughts:<p><pre><code>  - Determine&#x2F;guess the costs of the outsourcing and use it as the base for your\n  pitch. (i.e. what can I do with ~200k for my own pitch)\n\n  - They are open to shifting things off-site, use this to your advantage. Rails\n  devs are hard to find? What about a distributed team of talented Rails\n  developers? No longer are you restricted to a ~50 mile radius. Depending upon\n  your location, you might have a higher cost of living than remote developers\n  which is in your favor. Your candidate pool is now huge. Etc\n\n  - Fewer&#x2F;more talented developers over more&#x2F;less talented developers who\n  don&#x27;t even know the framework (Spring).\n</code></pre>\nIn all honesty, I&#x27;d expect the pitch to fail given the number of seemingly poor decisions made up higher to date. I am curious, is the software being developed an expense for the company or does it make money for the company? I&#x27;d expect the former, given the descriptions. Tip: If you can, work for projects that make companies money and are not seen as an expense. That subtle difference has huge impacts on management, pay, decision making, etc.",
+      "author": "hashtree",
+      "created_at": "2014-12-15T19:18:28Z",
+      "story_title": "When to quit?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=8753758",
+      "points": 0
+    },
+    {
+      "text": "The thing that people are missing is, tech is being used as a baby sitter. Just like TV was for me.  Now it&#x27;s worse because It&#x27;s always connected. Parents are fucking lazy today.  I see it constantly.  It&#x27;s about being connected to your kid that I&#x27;m for.  That&#x27;s fucking hard and people don&#x27;t want to do hard today when they come home from work.  They would rather sit and watch their own shit on their device because parenting is hard. Just look around the mall, airport or a dinner table. We&#x27;re not talking about 12 year olds.  These kids are 2, 4, 5, 7 and 9, etc... Their brains are developing and technology, scientifically proven, gets in the way of brain development- just like TV and video games in my gen. It&#x27;s not bad, in moderation, just like everything else in this world.  So, it&#x27;s not about the tech it&#x27;s about the family.  My 9 yr old kid reads 5-10 books a week.  She looses herself in her books to the point she can&#x27;t hear anyone.  Learning, safely, for the most part. Using her imagination instead of it being fed to her by the vast majority of the shit out there. she gets to play learning and thinking games, not fruit ninja.  What has changed from my gen is being connected 24&#x2F;7 has giving adults an easy way out from doing something hard.  I fucking want yell at a parent who is out to dinner with 2,3,4 year olds at the table playing with an iPad. While the parent is buried in their own. I limited the tech not because it&#x27;s tech, trendy and cool to do so but, because we want our kids to be able to communicate with other human beings and the ability resolve conflict through something other than a text or Facebook.  They will have plenty of opportunities to be immersed into technology and all troublesome things that come with it as a teen.<p>I know technology is empowering at the right age. But, I want both my kids to be exposed to cooking, knitting, skateboarding, swimming, playing sports, books, music and art by actually doing it versus it being fed to them on an iPad. If either one of them wants to learn a different programming language than me, I hope the fact that I&#x27;ve connected with my kid so we will be able to discover it together.<p>Bottom line, Generation Z is being raise by Apple, Samsung and Amazon. As a parent, I&#x27;m not OK with this.",
+      "author": "sandgaw",
+      "created_at": "2015-08-03T17:18:52Z",
+      "story_title": "Always Connected: Generation Z, the \u201cDigitarians\u201d",
+      "story_url": "http://randyapuzzo.com/blog/opinions/generation-z-the-digitarians/",
+      "comment_url": "https://news.ycombinator.com/item?id=9997903",
+      "points": 0
+    },
+    {
+      "text": "&gt; Hell, look at this very thread on HN. There are people further upthread essentially saying, &quot;Whatever, I like it because it&#x27;s convenient.&quot;<p>Is that so ridiculous a concept? People routinely trade privacy for convenience.<p>Sending my location to Google through their maps is ridiculously convenient. Getting around using public transportation, especially in a city I&#x27;m unfamiliar with, would be a pretty awful experience without it.<p>While it&#x27;s a small convenience, Gmail parsing my airline confirmation emails into an easy-to-read format is pretty cool, and I like that it&#x27;s done. To do this (and have a spam filter), they must be parsing my private email in some capacity.<p>I&#x27;ve personally never been a fan of digital personal assistants. I&#x27;ve only used Google Now and found it more annoying than effective. But I can certainly understand why getting up-to-date traffic information when you&#x27;re about to drive home from work would be a really useful thing to have. To do that, it has to learn your daily habits.<p>Convenience and privacy are almost always at odds with each other. It&#x27;s a give and take, so ideally I should be getting more convenience for whatever privacy I&#x27;m giving up. That may not be the case here, and I&#x27;m not saying where your personal line should be, but don&#x27;t assume people are ignorant just because they&#x27;re choosing convenience over privacy. (Not saying you are personally, but others in this thread are.)",
+      "author": "npizzolato",
+      "created_at": "2015-07-30T23:10:08Z",
+      "story_title": "I noticed some disturbing privacy defaults in Windows 10",
+      "story_url": "https://jonathan.porta.codes/2015/07/30/windows-10-seems-to-have-some-scary-privacy-defaults/",
+      "comment_url": "https://news.ycombinator.com/item?id=9978852",
+      "points": null
+    },
+    {
+      "text": "You won&#x27;t catch me defending open offices, but they&#x27;re even worse when they&#x27;re full and the meeting rooms are booked all the time. I even frequently can&#x27;t attend a standup or other meeting because someone is in the room who shouldn&#x27;t be. And of course they&#x27;re always on a phone call with a customer, or some other thing that can&#x27;t be interrupted.<p>I used to work from home, for 4 years. It&#x27;s hard to deal with all the stupid shit you put up with in offices.",
+      "author": "serve_yay",
+      "created_at": "2015-07-29T13:38:56Z",
+      "story_title": "Why Open Offices?",
+      "story_url": "http://acesounderglass.com/2015/07/27/why-open-offices-synchronicity/",
+      "comment_url": "https://news.ycombinator.com/item?id=9968516",
+      "points": 0
+    },
+    {
+      "text": "You&#x27;re talking to the wrong people.<p>I worked for a company that made an FDA approved diagnostic device.  And to be clear, for the condition it targeted, an incorrect diagnosis would kill.  The approval was slow, expensive, and cumbersome.  I absolutely support it.  Consider the average code quality you see with every piece of software you touch.  Hell, even apple can&#x27;t update their iphones -- with very few models to test -- without killing wireless on some of them.  The FDA required that your code was tested so that given certain inputs, it produced correct outputs every single time, and documentation to that effect.<p>I wish we could speed the process up, but I think it&#x27;s the best alternative we have going.<p>edit: this was my first serious dev job.  They didn&#x27;t use source control.  &quot;source control&quot; was a random computer holding the master copy; after a month or two of development, you&#x27;d spend a couple days merging your code into the master copy then copy the merged codebase to your desktop.  All 8 devs did this.  There were wild merge problems, as you can imagine with that much divergence.  &quot;History tracking&quot; was copying the entire directory structure to a series of labeled directories.<p>There were two ways to license the machines: one for human testing (with fda approval), and one for non-human testing.  The latter got releases every 3-6 mos.  One at least one occasion, code was shipped so broken that it conclusively proved it had never been successfully <i>run</i>, not even once.  The &quot;deploy&quot; process was to copy code from the master server, hit build in visual studio, and burn that to cds.<p>Automated tests?  What are those?  Test suites were run instructions written in a spiral notebook.  (To be fair, it&#x27;s hard to work with bio samples.)<p>I wrote a bunch of code that basically mocked the device by installed a special driver that replayed saved data files.  I wrote this on my own time so I could occasionally work from home without lugging a giant contaminated machine back and forth.  I shared it with coworkers and it eventually made its way to the testing lab on the other side of the country without my knowledge.  When I quit, I deleted all source code.  It turns out they hadn&#x27;t kept a copy of this driver and frantically contacted me several months after I left when an embedded system upgrade broke it.<p>Many of these are symptoms of a company run by bio scientists who viewed engineering as a cost center and barely even a real career.  There are lots of companies like this.",
+      "author": "x0x0",
+      "created_at": "2015-07-17T19:40:49Z",
+      "story_title": "The F.D.A.\u2019s Medical Device Problem",
+      "story_url": "http://www.nytimes.com/2015/07/17/opinion/the-fdas-medical-device-problem.html",
+      "comment_url": "https://news.ycombinator.com/item?id=9904820",
+      "points": null
+    },
+    {
+      "text": "I&#x27;ve fluctuated between being able to sleep easily and being unable to go to bed.<p>In the end the issue has always been satisfaction.  If I feel satisfied at the end of the day, there&#x27;s no resistance to sleep.  If I am &quot;missing&quot; something to satisfy me, I follow that craving and keep myself up far too late.  Sometimes that&#x27;s stimulation, sometimes it&#x27;s entertainment, sometimes it&#x27;s relaxation.<p>Meditation &#x27;cures&#x27; the issue for me too, but not really.  The issue is that when I am in the state that keeps me from being able to sleep, I tend to put off trying to meditate, in the same way I put off going to bed.  It helps, but the root of it is finding balance in my day.<p>Even through meditation if certain mental needs aren&#x27;t being met, my mind will get forced off track.  Sometimes I need more creative stimulation, sometimes I need to get lost in a good story, sometimes I just need to space out and let some background processes clean up.<p>My best sleep and wake cycle happened when I had a bit of a mental (hormonal?) boost after my daughter was born. It seems a bit funny, because most people complain about how they lose sleep with the baby needing to be fed etc.  But for about 6 months everything just felt right, and at 9 or 10 PM or whatever, going to bed just felt right, like there wasn&#x27;t anything else in the day that I wished that I could do.  I&#x27;d wake up after getting enough sleep without an alarm at 6:30 or so, and my daughter was sleeping through the night.<p>Now that ultimate satisfaction feeling has kind of worn off, my daughter is 2, is pretty demanding of my time, and when I get home from work it&#x27;s a constant stream of doing things for other people without an opportunity to attend to my own needs.  Forcing myself to go to sleep at 9 more than a couple of days in a row becomes impossible just because by that point my body just says &quot;Fuck you, you aren&#x27;t sleeping, you have things I need you to do. Fun things. Or at least you better start looking for something fun.&quot;<p>And the more tired I am, the harsher that is.  In general, my best successes come from getting enough rest in the first place.  The more tired I am going into a day, the harder it is to feel satisfied by the end of it, and the harder it is to sleep.<p>To that end, I nap on the weekend to catch up on sleep.  It&#x27;s part of my schedule to the point that my wife expects it.  No matter how rough the week is, by Saturday afternoon I&#x27;ll probably have caught up.<p>The other thing I try to do is be cognizant of what I&#x27;m craving and feed that need. A lot of sort of wasted time can happen while you&#x27;re frustrated that you want something but you&#x27;re not sure what it is, or you avoid it for some reason.  Maybe I&#x27;ve had an exhausting but not very mentally stimulating week and I&#x27;ve been playing a lot of video games.  I might have previously tried to force myself to not play video games if I felt I was playing them too much, but that would lead to me procrastinating on anything else either, and then ultimately caving when it got late in the evening and playing anyways but playing too late.  Now I might recognize that that&#x27;s the kind of stimulation that I&#x27;m missing, and get it out of the way ASAP, which might be enough to let me get to bed a little earlier.<p>Waking up is easy when you actually sleep as much as your body wants, no alarm needed even.  The real problem is getting to bed early enough that you consistently get to sleep as much as your body wants while still feeding those needs.  If you have a mentally unsatisfying and draining day, and all you can do after you come home is cook, clean, and go to sleep in order to get enough sleep to get up for work the next day, you&#x27;re going to find that soon you won&#x27;t be able to sleep again, because your brain is kicking your ass for not meeting its needs.",
+      "author": "zeidrich",
+      "created_at": "2015-07-08T16:04:24Z",
+      "story_title": "Why Can\u2019t We Fall Asleep?",
+      "story_url": "http://www.newyorker.com/science/maria-konnikova/why-cant-we-fall-asleep",
+      "comment_url": "https://news.ycombinator.com/item?id=9852505",
+      "points": null
+    },
+    {
+      "text": "&quot;Making my home the office is no different from making the office my home, as makes it feel like I never mentally stop working.&quot;<p>How quotable, I found it hard to separate work and home while working at home, took me a year to get it right, but after 1 year of doing so, I&#x27;ve found a few tricks and with a bit of discipline, I have been able to completely build a wall between work and home even though they are the same place. I will say it wouldn&#x27;t have been possible if my boss didn&#x27;t also work from home and encourage it. If my boss expected me to keep up with emails and phone calls after 5:30pm, I would probably hate the home office.",
+      "author": "Beached",
+      "created_at": "2015-05-22T03:45:53Z",
+      "story_title": "Is This the Office of the Future or a $5B Waste of Space?",
+      "story_url": "http://www.bloomberg.com/news/features/2015-05-21/wework-real-estate-empire-or-shared-office-space-for-a-new-era-",
+      "comment_url": "https://news.ycombinator.com/item?id=9586495",
+      "points": null
+    },
+    {
+      "text": "I'm in The Netherlands, and I recently checked for jobs: most are mid-career level in Java, C#/VB(6/.net) and PHP.<p>Work is concentrated around the cities Amsterdam, The Hague, Rotterdam, Eindhoven. Most jobs I've seen currently are at small companies which may turn out a bit of a hassle since cultural differences can cause problems.<p>Telecommunications here provide a dense high-speed cable-network even in rural areas, but workfloor-traditions require lots of face-time.<p>Entrepeneurs are not keen on telecommuting by their employees.\nLarge corporations are probably better organized so you can do work from home, but the coffee is usually free and commuting distances are rarely more than an hours drive (50km).<p>Wages for webdevelopment is between 2500 and 3500 euro per month for mid-career.<p>Look out for housing: it's extremely difficult to find a affordable and decent apartment - especially in the bigger cities. You could end up paying 1200 euro per month for a 3-room attic.<p>A friend of mine used to rent rooms to temp workers for a reasonable price. However, he is planning to move to Canada next year.",
+      "author": "Wimmer",
+      "created_at": "2009-11-24T00:04:48Z",
+      "story_title": "Ask HN: Geeks moving to the Netherlands",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=958420",
+      "points": 0
+    },
+    {
+      "text": "As someone who has worked from home for a year and half I can testify to the fact that wfh is not an easy thing to do. What I missed the most was whatever little interaction I had with colleagues. I used to get so frustrated at the end of the day that I just had to get out somwhere at the end of the day - be it to a coffee shop,just to see some people. Given a chance I wouldn't prefer to wfh again. I beleive the ideal combo is to work from office 3 days and wfh 2 days. That said, I know several folks who successfully wfh. I believe a lot depends on your personality.",
+      "author": "unohoo",
+      "created_at": "2009-11-20T12:27:32Z",
+      "story_title": "How to Work from Home Without Going Crazy",
+      "story_url": "http://task.fm/blog/2009/11/work-from-home-productivity/",
+      "comment_url": "https://news.ycombinator.com/item?id=952303",
+      "points": 0
+    },
+    {
+      "text": "I&#x27;m a Unix sysadmin in London, paid about \u00a350k (a pretty middling salary for the job). I need to work from home on an ad-hoc basis, due to a chronically ill partner and a small child to take care of - typically a day or two a week. Frankly, the ad-hoc WFH is work \u00a310-15k on its own.<p>I&#x27;ve had entire months done from home when it was necessary. This requires a much more organised approach than just staggering along to the office and working on autopilot. Communication is something you need to make damn sure you actively pursue. I have had the disconcertingly strange thought &quot;it&#x27;s Monday 9am, damn I wish I was at the office right now ...&quot; because Monday is a <i>very effective day</i> to show up around our work and liaise with people in real time.<p>I have a natural tendency to be a surly asshole. So one of the most productive things I&#x27;ve ever done in my job is to treat public relations as about half the job (which it is) and every email like a communication to a friendly but incisive journalist. This has worked out <i>really well</i>.<p>tl;dr If you want your work from home to work out, COMMUNICATE. COMMUNICATE. COMMUNICATE.",
+      "author": "davidgerard",
+      "created_at": "2015-04-18T10:29:51Z",
+      "story_title": "Does Working from Home Work? Evidence from a Chinese Experiment (2013)",
+      "story_url": "http://www.nber.org/papers/w18871",
+      "comment_url": "https://news.ycombinator.com/item?id=9398916",
+      "points": null
+    },
+    {
+      "text": "Does anyone have an understanding of whether there are corporate accounting and tax incentives that would explain some of the opposition to remote work?<p>I suspect there is some incentive for corporations and companies in general to spend money on real estate and offices, even though they would not really be necessary. It would explain things like Yahoo requiring all their remote employees to move to SF even though the city becomes ever less livable. Sure there are reasons to live there, but something seems off, why make people move there? Austin (and Dallas and Houston to a lesser extent) is another good example of there possibly being some kind of corporate tax and accounting incentive really driving this matter. Austin&#x27;s tech boom is really an artificial concoction that was initiated while Bush was governor to incentivize and attract, and even poach tech firms to Texas and Austin.<p>I have my suspicions that the tax and accounting regulations are far greater of a force of nature than is recognized regarding WFH and remote work, especially once companies grow to a certain size.<p>If you think about it. it&#x27;s absolutely insane that the tech industry is so obsessed with co-locating when, if you get off the fence, you can develop proper management and technology solutions that could make your workforce far more effective and productive. I mean what can you do to enable effective remote working with around $100,000+ in office space costs over a year? It makes no damn sense.",
+      "author": "wahsd",
+      "created_at": "2015-04-13T18:58:20Z",
+      "story_title": "To Raise Productivity, Let More Employees Work from Home (2014)",
+      "story_url": "https://hbr.org/2014/01/to-raise-productivity-let-more-employees-work-from-home",
+      "comment_url": "https://news.ycombinator.com/item?id=9369624",
+      "points": null
+    },
+    {
+      "text": "I think that this is a general problem with WFH. You&#x27;ll get 3-5 times more done, because most office environments are horrible and anti-productive, but you&#x27;re basically stepping out of the political fight. There&#x27;s so much nonverbal subcommunication that you&#x27;ll miss about who&#x27;s viewed as a top performer, who&#x27;s not, who&#x27;s ascending and who&#x27;s not.<p>The social environment of most workplaces is Meritocracy By Assertion. It has to conceive of itself as a meritocracy but the politically successful people are always most able to make themselves seem to have the most merit. No one ever said, &quot;I&#x27;m promoting this guy because of his political success&quot;. And yet... over time, what we see is that non-WFHers rise up the ranks, because it&#x27;s just such a political environment to be in the office during normal working hours, and, in general, when they get to the top, they&#x27;re hostile to the whole concept. So then you have places like Yahoo where, even if you don&#x27;t care about climbing the executive ladder, you have to adopt behaviors of those who do (namely, avoiding WFH).<p>The really depressing thing to learn about organizational politics is that, while they&#x27;re a grind for hard-working, decent people, they&#x27;re actually <i>fun</i> for psychopaths. About 95 percent of people will be utterly miserable if they have to spend 90 hours per week in a packed, open-plan environment. The other 5%, mostly psychopaths, thrive on that shit, like the creatures that live in deep-sea thermal vents (extremophiles). It energizes them.<p>You see this in <i>The Wire</i>. Stringer Bell doesn&#x27;t love &quot;The Game&quot; (meaning criminal enterprise). He plays it because he&#x27;s good at it and is trying to work his way out of it, but Marlo (and, to a lesser degree, Avon) is a natural gangster just as much as McNulty and Kima are natural cops. Natural office politicians are the 5% who don&#x27;t start to fade and fail when subjected to 90-hour weeks in open-plan bullpens, for the same reason that polar bears don&#x27;t mind ice. Eventually, though, an organization ends up full of natural politicians and has lost the whole &quot;vision thing&quot;.<p>Most organizations think that it&#x27;s valuable to &quot;be tough&quot; and schedule meetings during weird hours and cram developers together and set unrealistic deadlines. But the people who thrive in such environments aren&#x27;t &quot;the best&quot; in terms of the ability to get work done. They&#x27;re the natural politicians who thrive in that sort of environment.",
+      "author": "michaelochurch",
+      "created_at": "2015-04-13T17:22:53Z",
+      "story_title": "To Raise Productivity, Let More Employees Work from Home (2014)",
+      "story_url": "https://hbr.org/2014/01/to-raise-productivity-let-more-employees-work-from-home",
+      "comment_url": "https://news.ycombinator.com/item?id=9368971",
+      "points": null
+    },
+    {
+      "text": "JAMF Software | Minneapolis, MN or Eau Claire, WI | Onsite<p>Software Engineer (all levels)<p><a href=\"http:&#x2F;&#x2F;www.jamfsoftware.com&#x2F;jobs&#x2F;openings&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;www.jamfsoftware.com&#x2F;jobs&#x2F;openings&#x2F;</a><p>We help organizations succeed with Apple! We&#x27;re looking for software engineers with Java and&#x2F;or iOS experience to help build the Casper Suite, a leading Mac OS and iOS management solution.<p>At JAMF Software we work hard to turn great ideas into great products and services for our customers. And we have always been devoted to providing the best customer experience. Our team brings passion and dedication to this mission, and we seek out these characteristics in people looking to join us. Together, there&#x27;s no telling what we can accomplish as we continue to provide our customers with best-of-breed OS X and iOS management software\u2013software that has become the foundation for transforming education and business.",
+      "author": "pdubs",
+      "created_at": "2015-08-03T21:31:05Z",
+      "story_title": "Ask HN: Who is hiring? (August 2015)",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9999989",
+      "points": null
+    },
+    {
+      "text": "The problem with this argument is that it lumps all versions of &quot;Remote&quot; together, but that&#x27;s not really true. There&#x27;s a huge difference between the guy who is remote because he has a long commute, vs the guy who is remote because he lives on the east coast, vs the guy who is remote because he&#x27;s in china or london.<p>The common theme of all that is: timezones matter a lot. It&#x27;s hard to collaborate with someone really far away because they&#x27;ll tend to be asleep when you&#x27;re awake. Programmers like async communication for a lot of reasons, but real-time is important too.",
+      "author": "overgard",
+      "created_at": "2014-12-29T20:07:32Z",
+      "story_title": "How Paul Graham Is Wrong",
+      "story_url": "http://ma.tt/2014/12/how-paul-graham-is-wrong/",
+      "comment_url": "https://news.ycombinator.com/item?id=8811527",
+      "points": 0
+    },
+    {
+      "text": "Mail is a strange case.<p>If you are a tiny .com,  mail deliverability is a big problem.  I switched to gmail because I couldn&#x27;t post to W3C mailing lists from my own .com.  Mails from gmail are less likely to end up in the trash than from nobody.com and if you are trying to sell something you can&#x27;t have stuff get trashed.<p>Fortune 500 companies have the resources to fight deliverability issues, also there are a lot of biz people who handle insane volumes of email who swear by Outlook.<p>As for other stuff,  Google docs is a joke,  it is so hard to maintain and add features to software that revolve around async communication.  Whatever you think about Win 8,  Office 365 kicks ass.  (The async comm problem is so bad that it is easier to port Office to Android than Win 8)",
+      "author": "PaulHoule",
+      "created_at": "2014-08-01T15:06:48Z",
+      "story_title": "Google is stealing away Microsoft\u2019s future corporate customers",
+      "story_url": "http://qz.com/243321/google-is-stealing-away-microsofts-future-corporate-customers/",
+      "comment_url": "https://news.ycombinator.com/item?id=8120302",
+      "points": 0
+    },
+    {
+      "text": "&gt; 2. Walking over to someone and having a 15 minute conversation is less disrupting to the day than tossing a mention into the void and then having responses dribble in over the next hour and a half.<p>I fucking hate this, it&#x27;s less disrupting for you but the person you asked might be like me and need another 15-30 min to get back into the same focus state they were before your question came through.<p>If you think it&#x27;s hard to go do something else while you are waiting for a response to not lose context the same applies to the other side, it can be hard to get back into the context they were pulled from.<p>At least with async communication I can reply when I get unfocused or finish what I was working on, even just saying &quot;sorry, can&#x27;t answer you right now&quot; when in a state of deep focus takes me out of that state...<p>It&#x27;s extremely exhausting being the person who gets asked multiple times a day about things outside of the current context, switching them to answer your inquiries is not effortless, it just looks that way to you.",
+      "author": "piva00",
+      "created_at": "2024-09-23T11:41:11Z",
+      "story_title": "Amazon says workers must be in the office. The UK government disagrees",
+      "story_url": "https://www.bbc.co.uk/news/articles/cden9y37e6ro",
+      "comment_url": "https://news.ycombinator.com/item?id=41624999",
+      "points": 0
+    },
+    {
+      "text": "If you do text, you only help once. The problem is solved for everyone else, and you leave a trace for people searching for similar problems.<p>On the other hand, in secret 1:1 calls with no trace, that only help one and only one person, you can appear busy and productive while also helping people in secret, and doing so multiple times for the same or similar problem. You reap the rewards multiple times.<p>And since people never put any initial effort at all (they just say &quot;hi do you have a minute?&quot; instead of describing their issue), if multiple people have the same problem right now, then you have plausible deniability for your multiple calls because you didn&#x27;t know that they had the same issue, so that&#x27;s why all calls were separate instead of solving them all at once.<p>Don&#x27;t even mention the fact that others can explain their initial problem with screenshots, or with a Slack recording (literally 2 clicks, and then doing exactly the same as they would do during the first minute of the call anyway), to get quick context and then either solve the problem instantly or jump to a call. Nono, while those things get points for not being searchable, they still leave <i>some</i> useful information in the history (mainly some context and the moment in time when you had that conversation), and we can&#x27;t risk having that.<p>Also, if they send the video, Slack might even include a searchable transcription (I don&#x27;t know if that&#x27;s a feature yet though), and if that wasn&#x27;t bad enough, if you end up not knowing the answer, the video can even be shared with others on a shared channel to save time finding the person who knows how to fix the problem.<p>Hopefully you understand now the problems with async text communication.",
+      "author": "quectophoton",
+      "created_at": "2024-08-22T14:41:52Z",
+      "story_title": "No \"Hello\", No \"Quick Call\", and No Meetings Without an Agenda",
+      "story_url": "https://switowski.com/blog/no-hello-no-quick-call-no-agendaless-meetings/",
+      "comment_url": "https://news.ycombinator.com/item?id=41320824",
+      "points": 0
+    },
+    {
+      "text": "&quot;The technology just got mature enough that it&#x27;s not exciting to write about, but it&#x27;s still really widely used.&quot;<p>My money is on this. I think the simple usecase of async communication, with simple pub&#x2F;sub messaging, is hugely useful and not too hard to use.<p>We (as a Dev community) have just gotten over event sourcing, complex networks and building for unnecessary scale. I.e. we&#x27;re past the hype cycle.<p>My team uses NATS for Async pub&#x2F;sub and synchronous request&#x2F;response. It&#x27;s a command driven model and we have a huge log table with all the messages we have sent. Schemas and usage of these messages are internal to our team, and are discarded from NATS after consumption. We do at-least-once delivery and message handlers are expected to be idempotent.<p>We have had one or two issues with misconfiguration in NATS resulting in message replay or missed messages, but largely it has been very successful. And we were a 3 person dev team.<p>It&#x27;s the same thing as Kubernetes in my mind - it works well if you keep to the bare essentials and don&#x27;t try to be clever.",
+      "author": "liampulles",
+      "created_at": "2024-06-19T08:26:26Z",
+      "story_title": "Ask HN: Why do message queue-based architectures seem less popular now?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=40726094",
+      "points": 0
+    },
+    {
+      "text": "My sister has this annoying behaviour on chats, she will send a &quot;hi, how are you?&quot; and wait for a reply to then proceed with the conversation. I don&#x27;t reply messages promptly, usually leave it to be replied when I have idle time to get in the context of it, it&#x27;s not a productivity thing but just something that eases me.<p>Sometimes it will go days with just that message lingering &quot;hi, how are you?&quot; until I reply to then after a few hours&#x2F;a day I finally get what she wanted to ask. It&#x27;s just annoying, I&#x27;ve told her I much rather receive a &quot;hey, how are you? I need some help with X&quot; or whatever else it is the conversation to be. It&#x27;s just easier and effective async communication (we live in different timezones).",
+      "author": "piva00",
+      "created_at": "2024-04-30T11:27:47Z",
+      "story_title": "Don't Just Say \"Hello\" in Chat",
+      "story_url": "https://www.nohello.com/",
+      "comment_url": "https://news.ycombinator.com/item?id=40209807",
+      "points": 0
+    },
+    {
+      "text": "I think the split is rather in people&#x27;s communication skills, where remote amplifies the weaknesses. It&#x27;s further complicated by the prevalence of async communication - e.g. it&#x27;s more difficult to prevent&#x2F;clarify a misunderstanding in async.<p>Communication skills, like everything else, can be learned. But still, some people will be disadvantaged.",
+      "author": "The_Colonel",
+      "created_at": "2024-04-08T12:34:49Z",
+      "story_title": "Working from home isn't going away, even if some CEOs wish it would",
+      "story_url": "https://techcrunch.com/2024/04/07/working-from-home-isnt-going-away-even-if-some-ceos-wish-it-would/",
+      "comment_url": "https://news.ycombinator.com/item?id=39969045",
+      "points": 0
+    },
+    {
+      "text": "The main problem with live chats - whatever the underlying technology is - is that there is no searchable history.<p>The second main problem is Discord requires signing up and a phone number.<p>Third problem is async communication like forums is better for software development.",
+      "author": "nottorp",
+      "created_at": "2024-03-02T09:23:26Z",
+      "story_title": "Don't Use Discord for FOSS (2021)",
+      "story_url": "https://drewdevault.com/2021/12/28/Dont-use-Discord-for-FOSS.html",
+      "comment_url": "https://news.ycombinator.com/item?id=39571271",
+      "points": 0
+    },
+    {
+      "text": "I think you&#x27;re misunderstanding me. I&#x27;m not saying that remote work is impossible, or undesrable. I&#x27;m saying that it is a big change. Big changes take time. Time for the culture to change and time for the structure of organizations to change. If the advantages are big enough, that change can happen forcefully and quickly.<p>Online commerce is not a bad analogy. Barnes &amp; Noble didn&#x27;t become Amazon, Amazon did. IE, the advantages of online commerce where big enough to invent a new kind of company to do it. Remote working might be a bigger challenge than that on the kind of scale proponents seem to hope for.<p>Maybe we <i>will</i> see large companies go all, part or mostly remote. I don&#x27;t really know. It&#x27;s clear that remote collaboration can work (plenty of examples), but whether or not it works with existing structures is hard to know.<p>Face to face interaction between people is different from remote interaction in ways that are fairly fundamental to how we worked. Communication &amp; collaboration is really our speciality as a species, and we have a lot of inbuilt faculties to help. Some need physical presence. I think the internet is full of examples of remote communication failing in ways it wouldn&#x27;t have in person. We may even be demonstrating this now.",
+      "author": "netcan",
+      "created_at": "2015-05-25T14:14:57Z",
+      "story_title": "Ask HN: Why is it so hard to find remote jobs in Europe?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9600085",
+      "points": null
+    },
+    {
+      "text": "{ Shameless Plug } Its better if you can interest the main office in a collaboration tool, such as Sococo offers. It may improve your feeling of being included. It certainly increases the opportunity for communication.  Sococo tries hard to remove friction from remote collaboration, without sacrificing privacy.  For instance folks can see you are working in your virtual office, but your door is closed so they have to knock to talk to you.<p>I work with engineers in three states.  We&#x27;re all in a virtual office space, talking as needed (with webcam if desired) and sharing documents. Or just chatting on a variety of channels.  I honestly don&#x27;t know who is in which state, without asking.",
+      "author": "JoeAltmaier",
+      "created_at": "2014-12-04T15:39:13Z",
+      "story_title": "How common is it to work remotely as a programmer?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=8699725",
+      "points": 0
+    },
+    {
+      "text": "I&#x27;ve always felt like the world was missing a platform for remote musical collaboration.  This is a huge pain point for electronic music producers without access to session musicians or complex recording setups for acoustic drums.  As far as I know the only current solution is to buy generic sample packs (yuck) or put out an ad in craigslist and hope someone local responds.  A micropayment platform on top of this would be huge.  Think odesk for session musicians.",
+      "author": "pault",
+      "created_at": "2013-10-09T20:34:19Z",
+      "story_title": "Show HN: BandHub - The Internet Recording Studio",
+      "story_url": "http://getbandhub.com",
+      "comment_url": "https://news.ycombinator.com/item?id=6523655",
+      "points": null
+    },
+    {
+      "text": "I thought agile was supposed to be a preference for useful flexibility, rather than a fixed set of practices?<p>The canonical remote collaboration tools are IRC and mailing lists.<p>There are various sites that allow some sort of remote pair programming, I&#x27;m not sure if it&#x27;s just screen sharing plus audio chat or if there&#x27;s more structure to it.<p>At work we have conference calls, often with presenter-to-group screen sharing. (We use cisco webex, does anyone know an open alternative?)<p>For larger meetings we&#x27;ve been experimenting with videoconferencing between meeting rooms in different cities. Since being on video is annoying, maybe this would be an alternative to stand-up meetings? (I&#x27;m pretty sure whatever we use for this is proprietary as well, what&#x27;s a good open alternative?)<p>The point of many Agile practices is to increase communication. How can you best capture the ease of walking 2 cubes over to have a chat with your coworker? If everyone&#x27;s remote you don&#x27;t have as good a natural indication of how busy or available everyone is. If you build something to provide that indication, the boss can monitor it and it will stop working right.<p>If people are talking in the next cube over, I can ignore it or jump in if I hear something interesting or that I can help with. But in some cases the discussions are things that wouldn&#x27;t be discussed where certain other people might be able to overhear. How do you capture when communications should be <i>available</i> to some part of the group without interrupting them (so no acknowledgement needed from the recipient), but hidden from some other part of the group? And without requiring the people initiating the communications to explicitly bother to set this up? This is naturally baked in to physical-world interactions, is it useful enough to try to duplicate?<p>I&#x27;ve heard suggestions of a &quot;virtual office&quot; for voice chat, where you have a grid layout with cubes or conference rooms or whatnot and people have locations on that grid and can hear eachother (or not) based on how close they are. Is there anything that actually does this? Is it useful (or if it doesn&#x27;t exist, would it be useful to have or is it just gimmicky)?<p>From what I understand, electronic text-based communications tend to be archived for a long time for legal reasons. How far does this apply to voice communications, and does VoIP vs telephones make a difference? How far does this affect what is or isn&#x27;t said? I know at work, some conversations only happen in person or over the phone rather than IM or email. How important is this effect, and how does it impact getting work done?",
+      "author": "tbrownaw",
+      "created_at": "2013-10-01T18:02:29Z",
+      "story_title": "Rethinking Agile in an office-less world",
+      "story_url": "http://37signals.com/svn/posts/3641-rethinking-agile-in-an-office-less-world",
+      "comment_url": "https://news.ycombinator.com/item?id=6477913",
+      "points": 0
+    },
+    {
+      "text": "Somehow, and I don&#x27;t know how this is still possible in 2013, but I don&#x27;t consider remote collaboration tools to be a &quot;solved&quot; problem. I say this because at our shop, we have blocking issues with remote conferencing on a pretty regular basis. The most common problem is when one person turns on their speaker and creates feedback&#x2F;echo, and then we have to spend an annoying 5 minutes just tracking it down. Maybe we&#x27;re on the wrong tech (we use WebEx and Lync), or maybe it&#x27;s a training problem. But I suspect we&#x27;re not alone..<p>If there actually was a seamless audio&#x2F;video conferencing technology that still worked perfectly even when subjected to the dumbness of office people, then I think I would have a different opinion of remote work.<p>But as it is, I think the productivity tax is significant enough to be worth worrying about. Especially since the tax is not just inflicted on the people working remotely, but also on everyone in the office that interacts with them.",
+      "author": "paulhodge",
+      "created_at": "2013-09-09T21:48:24Z",
+      "story_title": "Connected But Isolated: The Real Problem with Working Remotely",
+      "story_url": "http://blog.screenhero.com/post/60401526813/connected-but-isolated-the-real-problem-with-working?",
+      "comment_url": "https://news.ycombinator.com/item?id=6356486",
+      "points": 0
+    },
+    {
+      "text": "I use Github professionally, and for my open source projects. The visibility of a project on Github is hard to beat, and is often found just because it's on Github. Outages usually come on the front-end, and often I've been able to push to Github within minutes of finding an outage. That said, we're a small company with almost no remote collaboration on a given project, so outage doesn't affect us much.<p>However, for my serious, closed-source projects (that I might want to become products) I use Bitbucket. So far I've experienced no outages.",
+      "author": "trebor",
+      "created_at": "2012-12-06T20:01:50Z",
+      "story_title": "Ask HN: GitHub vs Bitbucket",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=4883526",
+      "points": 0
+    },
+    {
+      "text": "A big change from then to now for remote collaboration is better connectivity in general, and technology such as Zoom and Teams. But how do you handle the time zone difference? That has always been the issue I&#x27;ve seen with any kind of real-time collaboration with contracrors or employees in India. If it&#x27;s work that doesn&#x27;t involve that, then what is the big difference now? Github? Slack?",
+      "author": "SoftTalker",
+      "created_at": "2025-09-20T18:08:59Z",
+      "story_title": "Microsoft memo advises H1B employees to return immediately if currently abroad",
+      "story_url": "https://x.com/onestpress/status/1969374699038675364",
+      "comment_url": "https://news.ycombinator.com/item?id=45315765",
+      "points": 0
+    },
+    {
+      "text": "Thanks for sticking the head out ;)<p>I&#x27;m really not sure where 1 to 3 come from? 1 and 2 are about spending time with people. 3 can&#x27;t also be true, just look at all the innovations that OSS has created (at least 90 perc. remote collaboration).<p>Number 4 is a real problem and a symptom of the biggest problem imo, which is that it&#x27;s hard to build trust online&#x2F;remotely.",
+      "author": "zurfer",
+      "created_at": "2025-09-10T10:14:36Z",
+      "story_title": "Microsoft is officially sending employees back to the office",
+      "story_url": "https://www.businessinsider.com/microsoft-send-employees-back-to-office-rto-remote-work-2025-9",
+      "comment_url": "https://news.ycombinator.com/item?id=45195567",
+      "points": 0
+    },
+    {
+      "text": "Isn&#x27;t this the problem with all no-code &#x2F; low-code platforms ?<p>Code is merely the leanest human-readable representation for loss-less specification of requirements.<p>We&#x27;re seeing this same pattern with &#x27;K8s YAMLs&#x27; and &#x27;prompt engineering&#x27;. There is an entire industry that&#x27;s re-inventing new DSLs which inevitably converge to a scripting language as requirements get more complex.<p>Instead of reinventing the abstraction, I&#x27;d like to see no-code UX patterns that losslessly map onto the underlying abstraction. That way you can use the UX pattern until it gets too tedious, and occasionally dip in-and-out of the code-view in a non-jarring manner.<p>Graph UI for manipulating git trees (gitgraph) is a great example. Orchestration UI views (Airflow &#x2F; Langraph) are another example that&#x27;s getting there. At a higher level of abstraction, Notion (CRDT UIs) do a good job of representing collaboration-locks using blocks. At the highest view, I&#x27;m a big fan of how Gather-town represents remote collaboration.<p>I&#x27;d like to see more of this.",
+      "author": "screye",
+      "created_at": "2025-07-07T15:14:14Z",
+      "story_title": "When Figma starts designing us",
+      "story_url": "https://designsystems.international/ideas/when-figma-starts-designing-us/",
+      "comment_url": "https://news.ycombinator.com/item?id=44491242",
+      "points": 0
+    },
+    {
+      "text": "I used to be on the other end of the remote working, meaning I was often the guy that had to go to make sure projector&#x2F;phone was working etc. Since I was IT, it was part of my job. But it get pretty annoying. I can&#x27;t imagine how annoying it would be for non-IT guy who keeps getting called in to do it.<p>So if you are a remote worker and you end up using someone else&#x27;s body often for remote meeting set up, please don&#x27;t forget to send a little thank you gift, like $10 amazon card every once in a while. Don&#x27;t forget, everyone else is already jealous&#x2F;upset that YOU get to work from home and enjoy all the benefits while someone else is stuck in office and on top of that has to act as your virtual hands&#x2F;feet.",
+      "author": "dba7dba",
+      "created_at": "2014-02-13T18:58:18Z",
+      "story_title": "Making Remote Work Work",
+      "story_url": "https://source.opennews.org/en-US/learning/making-remote-work-work/",
+      "comment_url": "https://news.ycombinator.com/item?id=7233374",
+      "points": 0
+    },
+    {
+      "text": "Are you a boss or a worker? That&#x27;s the real divide, for the most part. Bosses love AI - when your job is just sending emails and attending remote meetings, letting LLM write emails for you and summarize meetings is a godsend. Now you can go from doing 4 hours of work a week to 0 hours! And they let you fantasize about finally killing off those annoying workers and replace them with robots that never stop working and never say no.<p>Workers hate AI, not just because the output is middling slop forced on them from the top but because the message from the top is clear - the goal is mass unemployment and concentration of wealth by the elite unseen by humanity since the year 1789 in France.",
+      "author": "YY349238749328",
+      "created_at": "2025-12-26T16:37:17Z",
+      "story_title": "Rob Pike goes nuclear over GenAI",
+      "story_url": "https://skyview.social/?url=https%3A%2F%2Fbsky.app%2Fprofile%2Frobpike.io%2Fpost%2F3matwg6w3ic2s&viewtype=tree",
+      "comment_url": "https://news.ycombinator.com/item?id=46393623",
+      "points": 0
+    },
+    {
+      "text": "&gt; Or better yet, just ditch timezones altogether.<p>that is quite a terrible idea IMHO (at least if done internationally)<p>sure they make international meetings&#x2F;events harder, but for most people most of their live is bound to local time meanings even if you travel to another country. 7am is in the morning 7pm in the evening 11:59am is mid day etc. If you remove time zone then for some people 7am is morning for other it&#x27;s mid day and for other noon. So creating a lot of issues for everyone just to make international remote meetings and events easier seems like a bad idea, not even considering the absurde level of practical issues a switch like that would cause for any country not around UTC+0. Even more so remote meetings and events normally involve software and and time zone confusions are very solvable there (display time dynamically in the time zone device currently displaying it (but with time zone suffix, and some considerations about storage wrt. changing time zones, also maybe add an option to display in home instead of current time zone)). Annoying is how few programs do that properly.",
+      "author": "dathinab",
+      "created_at": "2025-10-28T00:39:52Z",
+      "story_title": "Avoid 2:00 and 3:00 am cron jobs (2013)",
+      "story_url": "https://www.endpointdev.com/blog/2013/04/avoid-200-and-300-am-cron-jobs/",
+      "comment_url": "https://news.ycombinator.com/item?id=45728090",
+      "points": 0
+    },
+    {
+      "text": "&gt;What I find entirely humorous about this is its executives that want hybrid &#x2F; RTO by a large margin, and comparatively few employees want hybrid &#x2F; RTO and prefer working from home.<p>Converting an in-person culture to a remote culture can be hard and many companies haven&#x27;t done a good job. A functioning team can go remote, but over team, many companies are starting to see where it falls down. For example, you don&#x27;t have a culture of writing things down and decisions are made it meetings, or informal conversations. Tons of a context gets lost. Also discussions must be serialized. Most &quot;planning&quot; sucks over remote meetings because of this. Things like breakout rooms help parallelize discussion - but companies that are async first can run rings around the &quot;marathon meeting&quot; type cultures. Working in person smooths over many of the inefficiencies and minor disconnects this causes.<p>And onboarding and training new people is much harder remotely ... if you don&#x27;t actually have an onboarding process. In person, people can somewhat onboard by &quot;learning through osmosis&quot; and the natural connections of just meeting people, building report, helping them out. A few zoom training sessions and then getting tossed in the deep end is going to work for some people, not for others and then will bring an organizational toll over time. Companies like GitLab have remote-first ways to approach this ... but without similar investment, things will degrade.<p>And third, it is that is much harder to gain visibility and micromanage a remote team. If you don&#x27;t have good async processes, written culture, or metrics, managers can get in the trap of &quot;not knowing what everyone is doing,&quot; not being sure if they are on track for success or failure. Plenty of ways to avoid this, but plenty of things are much harder without approaching them from a remote-first mindset. Interpersonal issues on the team: old playbook, take them out to lunch for coffee for an informal conversation. New playbook, avoid or have an awkward conversation over a 30 minute 1:1 zoom, where you could be being recorded so nothing of consequence is said. Checkin on sales to see if the quarter is on track: walk down the sales area and assess the vibe. Tons of a excitement and backslapping and gongs, no worries; everyone looking glum, I need a have a deep conversation with the regional manager. New playbook: review salesforce data that you know is bullshit and are frustrated you can&#x27;t figure out why things aren&#x27;t like they used to be. Is it because all the new hires we brought on don&#x27;t seem to be productive? Did remote kill everyone&#x27;s mojo? Are my middle managers able to hold their team to account?",
+      "author": "jacobr1",
+      "created_at": "2024-11-13T23:57:57Z",
+      "story_title": "Amazon Makes It Harder for Disabled Employees to Work from Home",
+      "story_url": "https://www.bloomberg.com/news/articles/2024-11-13/amazon-makes-it-harder-for-disabled-employees-to-work-from-home",
+      "comment_url": "https://news.ycombinator.com/item?id=42131599",
+      "points": 0
+    },
+    {
+      "text": "I wish I could enforce meeting rules at work but they are dictated by TPTB. We recently had cameras forced on because management suspected people weren&#x27;t paying attention. That is correct. The meetings are regularly derailed by someone, typically some kind of Product Manager, waxing poetic about whatever they think is important. Cameras-on made life even worse. Now I have to sit prim and proper in my chair for 30 extra minutes because no one will shut the malignant extrovert up. Work gets delayed, boredom sets in, etc.<p>I don&#x27;t even know who to blame for this. It&#x27;s really not much better than it was in person. In person meetings sucked more, as you had to be physically present to be talked at, and at least with a remote meeting I can just minimize the meeting and try to get back to work.<p>I would estimate 90% of my meetings are useless. 50% of the 10% remaining could be emails, and 50% are probably worth it. Why can&#x27;t I just build software? Perhaps PMs and management should get their own meeting where they can just listen to themselves talk.",
+      "author": "zer8k",
+      "created_at": "2024-07-15T18:57:12Z",
+      "story_title": "How do we make remote meetings not suck? (2018)",
+      "story_url": "https://chelseatroy.com/2018/04/05/how-do-we-make-remote-meetings-not-suck/",
+      "comment_url": "https://news.ycombinator.com/item?id=40970487",
+      "points": 0
+    },
+    {
+      "text": "Honestly? I do not care much about charts in general, while I do care much about the availability of the data used to produce a chart... In way too much cases I see plots and no data, sometimes data are there but not easy to use, and another thing I do care is the ability to tweak a graph.<p>The above are between the reasons I prefer remote meeting where data are to be shown instead of in person: anyone attending should have a computer ready to use and IF data are shared and ready usable I can live tweaks a plot ad reason on it while I listen end eventually pose relevant questions shown at my own turn something. Surely not all presentations are meant to be interactive session, but being able to interact even in async form reading a journal article, playing with the data and eventually drop a mail to the author is a nice thing, typically uselessly hard today where in tech term it can be extremely simple.<p>That&#x27;s another reason I have presentation software&#x2F;office automation one instead of plain org-mode, Jupyter, R Studio etc because change things it&#x27;s hard while it should be easy. Org-mode is excellent to present but not really interactive, I have to regenerate plots to see changes or push data to external software, Jupyter is not really meant to present, R Studio offer nice LaTeX integration and tabular view but do not offer nice means to present, though they are still FAR better then presentation software and even if have some safety aspects to be taken into account I prefer countless of time receiving an active document (org-mode, jupyter notebook etc) instead of a pdf or even worse some office formats.",
+      "author": "kkfx",
+      "created_at": "2024-06-23T09:54:56Z",
+      "story_title": "I've stopped using box plots (2021)",
+      "story_url": "https://nightingaledvs.com/ive-stopped-using-box-plots-should-you/",
+      "comment_url": "https://news.ycombinator.com/item?id=40766141",
+      "points": 0
+    },
+    {
+      "text": "Opposite of my experience, I daily drove a Pixel 6 Pro from launch until 8 Pro launched and have been using 8 Pro since. I upgraded because I can, my Pixel 6 Pro is working just fine, I&#x27;ve added it to my growing device catalog for testing during mobile development. Over the course of the 6 Pro, I replaced it twice, once for a cracked screen and the second time for cracked back glass using preferred care (both close in time to each other from similarly stupid drops). I do not use a case for my phone. None of those three devices had any issues with battery. My partner is using a 7,  two of my friends have 6 Pros, and I just upgraded my parents from 4a to 7a and battery hasn&#x27;t really been a serious problem from any of them. It&#x27;s not insanely good but it&#x27;s also not a pain point for me.<p>As an engineering lead I do a lot of my non-programming work directly on Pixel, including tons of remote desktop, meetings, GitHub&#x2F;productivity, k8s management, etc. I don&#x27;t get to write code nearly as much any more, probably around 10-20% of my work week. At least for those workloads, things are fine. But the workload you run can dramatically change things, especially if you&#x27;ve got particularly power hungry apps involved. The OS gives you tools to identify what those apps might be when you dig into the battery area of settings.<p>&gt; even without google play services. (came from a 5a)<p>Since you can&#x27;t remove GMS from a Pixel without flashing a ROM to it as far as I know, can I assume you are not using stock software? A lot of Pixel&#x27;s battery performance is made up using the adaptive battery features. When they are off, things are more dicey. Do those work on custom non-GMS ROMs to begin with?<p>To sum it up, battery can definitely be better, but I&#x27;m just not seeing the kinds of problems people complain about and that surprises me given my experiences.",
+      "author": "rezonant",
+      "created_at": "2023-11-23T08:55:31Z",
+      "story_title": "Three chips in and Google Tensor is on life support",
+      "story_url": "https://www.notebookcheck.net/Three-chips-in-and-Google-Tensor-is-on-life-support.768438.0.html",
+      "comment_url": "https://news.ycombinator.com/item?id=38390819",
+      "points": 0
+    },
+    {
+      "text": "I&#x27;ve reviewed old meeting recordings, when my notes were not clear&#x2F;complete, and after getting over what I sound like generally (an issue on any recording device!) I sound clearer than some people who are using wired headsets. I&#x27;m actually using a bone-conduction headpiece (Shokz OpenRun, a friend has some from a different manufacturer and he sounds fine too when using them for a phone call) so it might be even more surprising that I sound reasonable.<p>If someone <i>does</i> have a problem with how I sound then they can buy me a decent wired headset, or just stop inviting me to remote meetings that I don&#x27;t want to be in anyway :)",
+      "author": "dspillett",
+      "created_at": "2023-10-13T08:59:14Z",
+      "story_title": "Not setting up Find My bricked my MacBook",
+      "story_url": "https://www.tokyodev.com/articles/not-setting-up-find-my-bricked-my-macbook",
+      "comment_url": "https://news.ycombinator.com/item?id=37868416",
+      "points": 0
+    },
+    {
+      "text": "Sounds very similar for me. It is pretty annoying sometimes, especially on remote meetings. I think it is some kind of ADHD tendency.<p>My comment came out quite black and white, the reality is of course very nuanced. I personally have hard time focusing. Even if I find the topic interesting I&#x27;m constantly switching attention, unless there is a strong immersion, like with development work.<p>My point was just that the &quot;life hacks&quot; of learning are quite useless if you are not interested or disciplined in the first place, and if you are... you unlikely need them. At least my personal experience is that when the topic is interesting and I have motivation, I usually &quot;find a way&quot; to learn more.",
+      "author": "tappio",
+      "created_at": "2023-09-25T17:26:04Z",
+      "story_title": "The myth of the myth of learning styles",
+      "story_url": "https://nedbatchelder.com/blog/202309/the_myth_of_the_myth_of_learning_styles.html",
+      "comment_url": "https://news.ycombinator.com/item?id=37647486",
+      "points": 0
+    },
+    {
+      "text": "I wish we had remote meetings, even annoucements, and other such stuff still noted in an &quot;internet time&quot; like that.",
+      "author": "coldtea",
+      "created_at": "2023-09-23T17:23:29Z",
+      "story_title": "Foot \u2013 A fast, lightweight and minimalistic Wayland terminal emulator",
+      "story_url": "https://codeberg.org/dnkl/foot",
+      "comment_url": "https://news.ycombinator.com/item?id=37625304",
+      "points": 0
+    },
+    {
+      "text": "Chelsea Troy has a great article describing this exact problem with meetings, and it applies to both remote &amp; in-person meetings:<p><a href=\"https:&#x2F;&#x2F;chelseatroy.com&#x2F;2018&#x2F;03&#x2F;29&#x2F;why-do-remote-meetings-suck-so-much&#x2F;\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;chelseatroy.com&#x2F;2018&#x2F;03&#x2F;29&#x2F;why-do-remote-meetings-su...</a><p>And then she describes the solution - assign a moderator to your meetings:<p><a href=\"https:&#x2F;&#x2F;chelseatroy.com&#x2F;2018&#x2F;04&#x2F;05&#x2F;how-do-we-make-remote-meetings-not-suck&#x2F;\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;chelseatroy.com&#x2F;2018&#x2F;04&#x2F;05&#x2F;how-do-we-make-remote-mee...</a><p>Just like we all know that meetings are better with agendas, notes, and action items, having a moderator also important.",
+      "author": "jasonpeacock",
+      "created_at": "2023-06-20T18:24:16Z",
+      "story_title": "Return to Office Enters the Desperation Phase",
+      "story_url": "https://www.nytimes.com/2023/06/20/business/return-to-office-remote-work.html",
+      "comment_url": "https://news.ycombinator.com/item?id=36408326",
+      "points": 0
+    },
+    {
+      "text": "We (I squarely place myself in this group) kind of are pushing office workers to adjust how they do things though. If you&#x27;ve got a few remote attendees in a meeting then you&#x27;re running a remote meeting, for it to be effective for everyone you can&#x27;t do things like scribbling on whiteboards, and you have to run it from a space where video calling actually works.<p>Post-pandemic I worked with a few project managers who hated this, and would constantly complain about people not coming into the office for meetings because now they had to actually plan things, rather than just finding a random corner and talking things over. I even kind of get it, semi-remote meetings are the worst of both worlds, with the people in a meeting room wanting to draw on a whiteboard, and the people who are remote often struggling with audio from whatever crap microphones are in the room.<p>I suspect, after another few years of having this same discussion every few weeks, things will eventually settle down with some companies choosing to be co-located companies, and others choosing to be fully remote. Similarly to how you might select which company you work for based on what they do, or the personality of the people you interviewed with, people will also take into consideration how they want to work. I very much doubt there&#x27;ll be many companies which routinely have both remote and co-located employees.",
+      "author": "jon-wood",
+      "created_at": "2023-05-15T10:47:41Z",
+      "story_title": "Dell goes back on WFH pledge, forces employees to come back to the office",
+      "story_url": "https://www.techradar.com/news/dell-goes-back-on-wfh-pledge-forces-employees-to-come-back-to-the-office",
+      "comment_url": "https://news.ycombinator.com/item?id=35946171",
+      "points": 0
+    },
+    {
+      "text": "Because one wants to have private in person communication. In my experience cubical and closed door office environments maximize communication and collaboration while open concept reduce it.<p>Closed doors are like therapist room - you get to the meaning of topics fast. They allow conflict resolution and discussion.<p>Open concept are like libraries, everyone is silently trying to to disturb each other working. Full of visual and audible distractions.<p>WFH remote meeting have the lowest form of communication bandwidth. It&#x27;s hard to arbitrage interactions with no visual cues, invites multi-tasking during meetings, and encourages disengagement.",
+      "author": "d_sem",
+      "created_at": "2023-03-12T16:05:47Z",
+      "story_title": "Meta rediscovers the cubicle",
+      "story_url": "https://calnewport.com/meta-rediscovers-the-cubicle/",
+      "comment_url": "https://news.ycombinator.com/item?id=35121787",
+      "points": 0
+    },
+    {
+      "text": "It&#x27;s really annoying when I order a new VPS and it is set to whatever time zone the company&#x27;s headquarters are located in. As if I give a damn about what time it is in PDT! I don&#x27;t know about abolishing time zones in the real world, but at least for servers it makes total sense.<p>That, and the missing UTF-8 locale, are among the most annoying defaults that I routinely encounter on newly ordered servers.",
+      "author": "kijin",
+      "created_at": "2015-07-28T02:54:01Z",
+      "story_title": "The Time Zone Rebels of the World",
+      "story_url": "http://www.hopesandfears.com/hopes/city/city/215293-the-time-zone-rebels-of-the-world",
+      "comment_url": "https://news.ycombinator.com/item?id=9959281",
+      "points": null
+    },
+    {
+      "text": "I&#x27;ve been living in Thailand while I work on a startup, and the rest of my team lives in the US. I&#x27;ve been trying to maintain some overlap with US timezones, which means regularly staying up until 3 or 4 in the morning. I try to get at least 8 hours of sleep and don&#x27;t set an alarm, but now this article has got me worried about the long term effects.<p>It&#x27;s often difficult to stick to my schedule. Sometimes I can get very focussed on my work, and I look out the window to see that the sun has already come up. It only takes one mistake like this to throw out my schedule for the whole week, and I have insomnia if I try to fall asleep at the usual time. Often the only way to fix it is by forcing myself to wake up very early, so that I&#x27;m tired enough to fall asleep the next night.<p>So this article has been pretty eye-opening for me, and I&#x27;ll be monitoring my routine more closely now.",
+      "author": "nathan_f77",
+      "created_at": "2015-07-27T12:27:13Z",
+      "story_title": "Are Night Shifts Killing Me?",
+      "story_url": "http://www.bbc.co.uk/news/magazine-33638905",
+      "comment_url": "https://news.ycombinator.com/item?id=9954706",
+      "points": 0
+    },
+    {
+      "text": "&gt; I honestly don&#x27;t think you followed my links and read carefully.<p>Indeed, but some great minds of our generation are probably working on figuring out a way to make people do that.<p>&gt; And you&#x27;re ignoring the opportunity costs ...<p>To my credit, I did write: &quot;Ads potentially rob you of time&quot;.  Reading&#x2F;viewing&#x2F;listening to ads isn&#x27;t free, of course. Your time and attention are a resource.<p>But opportunity costs are fictional, unless you can show that an actual opportunity is lost.  People who have a valuable opportunity to chase generally prove that by chasing that opportunity and not (for example) sitting in front of a TV watching a commercial.<p>If you&#x27;re viewing an ad right now, it can safely be assumed that <i>that</i> is currently your best opportunity.<p>Ads certainly do not coerce you into losing opportunities.<p>(I will sooner believe that the alleged losses due to copyright infringment are actual!)<p>It&#x27;s past 2 p.m. in my timezone and I haven&#x27;t seen a single ad since I woke up at 6. Didn&#x27;t watch any TV or listen to a radio. I use AdBlock on my web browser at home and work. Didn&#x27;t bicycle past any billboards. Amazingly, nobody has tried to sell me anything yet.<p>Really, it&#x27;s not that hard to live ad-free. Just block whatever you can, and opt out of the remaining ad-loaded culture.",
+      "author": "kazinator",
+      "created_at": "2015-07-24T21:34:03Z",
+      "story_title": "Phone Janitor \u2013 Take control of your phone number",
+      "story_url": "https://phonejanitor.com/",
+      "comment_url": "https://news.ycombinator.com/item?id=9945336",
+      "points": 0
+    },
+    {
+      "text": "Yeah, I currently do this manually, and being in the opposite time zone of my target audience, it is pretty annoying (especially with Instagram where you must use the app). Will immediately try this out once there is IG support.",
+      "author": "reustle",
+      "created_at": "2015-07-24T16:04:05Z",
+      "story_title": "Pixbuf \u2013\u00a0A social media tool for photographers",
+      "story_url": "http://pixbuf.com",
+      "comment_url": "https://news.ycombinator.com/item?id=9942914",
+      "points": 0
+    },
+    {
+      "text": "EDIT: I realize I left out my main point: I definitely agree with several of the points in the article. I have long wished for some way to traverse ObjectSpace easily and to know what code is being actually executed at any point in time. Lack of use of or availablity of comprehensive static analysis tools in our programming today is a huge problem, IMO. &lt;&#x2F;end edit&gt;<p>I don&#x27;t have much experience with Ruby debuggers, as I rarely use them.<p>I do use RubyMine, every day. It&#x27;s got powerful inspections and is an incredibly valuable tool for me. But, I originally used IDEA many years ago, and I don&#x27;t think that RubyMine is anywhere near as powerful, because of all the dynamism inherent in Ruby.<p>I personally think that Ruby is far too flexible a language. I use metaprogramming, monkey patching, and `method_missing` exceedingly sparingly, if at all. I try to never make code any less traceable than possible. But, I use Rails, and while I don&#x27;t dive into the Rails source very often, I&#x27;m sure there&#x27;s a lot of hidden stuff in there. All sorts of methods added to classes (ActiveSupport - inflections, time zone helpers, ... - and all the core extensions that have made their ways into gems that do not even require ActiveSupport), and all of my URL helpers which use method_missing to &quot;define methods&quot; that never existed. In a word, Ruby&#x27;s dangerous (and can be made to be very hard to reason about).<p>I have been watching <a href=\"http:&#x2F;&#x2F;crystal-lang.org&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;crystal-lang.org&#x2F;</a> every once in a while. I think one of the core strengths of Ruby is how concise and elegant it is or at least can be, and how readable it is or at least can be. It&#x27;s pretty damn nice in a lot of ways. The community support is of course incredible as well (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;bbatsov&#x2F;ruby-style-guide\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bbatsov&#x2F;ruby-style-guide</a> is great, <a href=\"http:&#x2F;&#x2F;slim-lang.com&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;slim-lang.com&#x2F;</a> has made markup a non-arduous task, etc). Maybe we can do better.<p>EDIT: Incidentally: a lot of my complaints about Ruby are things that I would say about JS as well, but I have considerably less experience there. I just know that I&#x27;ve half-learned sooo many JS patterns. While I don&#x27;t know Python, one of the things I&#x27;ve really liked hearing about it is how there&#x27;s supposed to be &quot;one right way&quot; to do stuff. I think this is good. Code serves a purpose, it&#x27;s a functional tool - IMO, it&#x27;s not like written language where you really need a bunch of similar-but-different ways to get the same meaning across.",
+      "author": "nchelluri",
+      "created_at": "2015-07-08T16:19:49Z",
+      "story_title": "Ruby Is Defined by Terrible Tools",
+      "story_url": "http://devblog.avdi.org/2015/07/08/ruby-is-defined-by-terrible-tools/",
+      "comment_url": "https://news.ycombinator.com/item?id=9852666",
+      "points": null
+    },
+    {
+      "text": "I wish Microsoft would take a leaf out of anyone's book. Even the silliest of updates (definitions and rules for God's sake!) require a reboot: Just yesterday an update to the timezone rules forced me to restart Windows 7 (on my Desktop).",
+      "author": "ComputerGuru",
+      "created_at": "2009-12-07T13:58:18Z",
+      "story_title": "Chromium Software Updates: Courgette",
+      "story_url": "http://www.chromium.org/developers/design-documents/software-updates-courgette",
+      "comment_url": "https://news.ycombinator.com/item?id=981149",
+      "points": 0
+    },
+    {
+      "text": "It&#x27;d be awesome if they supported more timezones. It is always annoying to calculate the time difference",
+      "author": "Matt3o12_",
+      "created_at": "2015-06-29T21:30:02Z",
+      "story_title": "Livecoding.tv (YC S15) Is Twitch.tv for Coding",
+      "story_url": "http://techcrunch.com/2015/06/29/yc-backed-livecoding-tv-is-the-twitch-tv-for-coding/",
+      "comment_url": "https://news.ycombinator.com/item?id=9801256",
+      "points": null
+    },
+    {
+      "text": "Why aren&#x27;t leap seconds treated as a time zone change, like a daylight saving time transition? Keep the underlying clock counting the number of actual seconds since midnight, January 1st, 1970 (or whatever your epoch of choice is) and just add one more second into the offset to local time. Is there some big problem with this approach I haven&#x27;t thought of, or is there just too much history with doing it the other way to change now?",
+      "author": "mikeash",
+      "created_at": "2015-06-29T14:15:13Z",
+      "story_title": "With 61 Seconds in a Minute, Markets Brace for Trouble",
+      "story_url": "http://www.bloomberg.com/news/articles/2015-06-28/with-61-seconds-in-a-minute-markets-brace-for-trouble",
+      "comment_url": "https://news.ycombinator.com/item?id=9798171",
+      "points": null
+    },
+    {
+      "text": "Take this as your reminder to participate in lobbying against leap seconds.  They serve no useful purpose: The drift between civil noon and solar time they prevent would take thousands of years to reach even 1 hour.  The thing leap seconds are tracking &quot;mean solar time&quot; is not something that exists, it&#x27;s a mathematical abstraction; actual solar time differs substantially from mean solar time depending on your location and the time of year. Applications that care about solar time are usually frustrated by leapseconds in any case; since they result in unpredictable discontinuities in the difference between solar time and civil time; and most systems provide no way to report the history of leap seconds to applications.<p>If people still care about solar noon matching civil noon 4000 years from now they simply need shift the timezones by an hour. This is a much safer and more reasonable change which could be planned a hundred years in advance and wouldnt require a constant feed of unpredictable &quot;trusted&quot; leap seconds. Systems already handle mixed timezones well and will continue to do so since computers exist worldwide.<p>As more distributed systems become sensitive to second-scale timing and the cost of reliable oscillators that can keep time autonomously continues to decline the cost of leap-seconds will continue to increase; but the value they provide (primarily political bragging rights about Greenwich being part of the definition of civil time) will remain at practically zero for almost everyone.<p>Workarounds like leap-smear are just that-- workarounds, and add more possible failure modes to leap-second handling and will cause different failure modes for applications that care about time in different ways, e.g. caring about frequency vs time; or just from having even more ways to handle the leap second.<p>Moreover, the discontinuation of leapseconds is simple and nearly costless. Announce that no more will be issued; then don&#x27;t issue anymore of them.",
+      "author": "nullc",
+      "created_at": "2015-06-28T07:02:57Z",
+      "story_title": "FreeBSD Support for Leap Seconds",
+      "story_url": "https://www.freebsd.org/doc/en_US.ISO8859-1/articles/leap-seconds/article.html",
+      "comment_url": "https://news.ycombinator.com/item?id=9792709",
+      "points": null
+    },
+    {
+      "text": "I think there is a deeper Problem with our attention span and concentration ability when people need this type of &quot;noise&quot;.<p>If people feel the need to hear &quot;caf\u00e9 noise&quot;, maybe it&#x27;s just a sign of loneliness?<p>And if you need white&#x2F;pink&#x2F;whatever-noise, maybe your office should integrate some noise policies or try to reduce noise by giving offices to small teams of people.<p>I get that people use those audio streams and soundfiles to &quot;shut off distractions&quot;, but to me, this is only a fix to a bigger problem.<p>Edit: Maybe someone should start beerbarsound.com, so you feel like you&#x27;re out drinking with your friends, but in reality you&#x27;re sitting at home&#x2F;the office, working, without any friends.",
+      "author": "axx",
+      "created_at": "2015-07-15T14:39:13Z",
+      "story_title": "Hipster Sound \u2013\u00a0Coffee shop booster",
+      "story_url": "http://hipstersound.com",
+      "comment_url": "https://news.ycombinator.com/item?id=9891460",
+      "points": null
+    },
+    {
+      "text": "It&#x27;s not just for google business accounts, they just made it even more difficult to find for personal accounts. I ran into this about a week ago.<p>In GMail, click the tile icon &gt; More &gt; Even more from Google &gt; scroll to Home &amp; Office &gt; Sites. From there you can create Google Sites for personal use.",
+      "author": "Denzel",
+      "created_at": "2015-06-28T21:24:05Z",
+      "story_title": "Ask HN: Best host for a one-page website?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9795159",
+      "points": null
+    },
+    {
+      "text": "I&#x27;m in the Midwest USA, I work a 9-5 day job (W2) and brought in $45k in side income freelancing (1099) last year, with a few grand in expenses. I own a house (home office deduction, mortgage interest, etc) and have two kids (deductions), trade stocks for fun (dividends, capital gains&#x2F;losses). I paid my brother $5k as a subcontractor on a project.<p>Admittedly, as a sole proprietor my taxes are simpler than many business owners&#x27; taxes would be, but their considerably more complicated than the average Joe&#x27;s.  My accountant charged me $135 to handle everything for me. He&#x27;s been doing business with my family for years, but I&#x27;m more than happy to pay him and he seems to do a pretty good job of finding me deductions.<p>Is this uncommon?  Are reputable tax accountants that hard to find, or are they really that expensive? I can&#x27;t think of a reason I&#x27;d buy TurboTax or anything else when I can have someone with 30+ years experience taking care of it for me...",
+      "author": "marpstar",
+      "created_at": "2015-04-15T15:59:25Z",
+      "story_title": "Would You Let the I.R.S. Prepare Your Taxes?",
+      "story_url": "http://mobile.nytimes.com/2015/04/16/technology/personaltech/turbotax-or-irs-as-tax-preparer-intuit-has-a-favorite.html?_r=0",
+      "comment_url": "https://news.ycombinator.com/item?id=9381841",
+      "points": null
+    },
+    {
+      "text": "I have been at home as an independent dev for almost 15 years and I love the flexibility..BUT, there is one thing that work-from-home people almost universally agree is a drag. When work is just a few feet away, it is hard to draw a line from where work ends and life begins. I hate the fact that the first place my kids ever come looking for me is my home office.",
+      "author": "keithwarren",
+      "created_at": "2015-04-13T13:57:43Z",
+      "story_title": "To Raise Productivity, Let More Employees Work from Home (2014)",
+      "story_url": "https://hbr.org/2014/01/to-raise-productivity-let-more-employees-work-from-home",
+      "comment_url": "https://news.ycombinator.com/item?id=9367587",
+      "points": null
+    },
+    {
+      "text": "Having some sort of dedicated home office space is soooooo key. Otherwise there&#x27;s almost no boundary at all between work life and home life. It becomes hard to mentally get <i>into</i> &quot;work mode&quot; when the work day starts and it&#x27;s hard to fully <i>out of</i> &quot;work mode&quot; when the work day is over.<p>Over the years I&#x27;ve found that the vast majority of work-from-homers share this opinion. Almost unanimously.",
+      "author": "JohnBooty",
+      "created_at": "2015-03-31T02:54:52Z",
+      "story_title": "\u201cToday we moved into our new Facebook building\u201d",
+      "story_url": "https://www.facebook.com/photo.php?fbid=10101999874192881",
+      "comment_url": "https://news.ycombinator.com/item?id=9294104",
+      "points": null
+    },
+    {
+      "text": "While in C++, RAII is a good practice, it has it&#x27;s fair share of problems you should not ignore. Debugging, profiling and unit testing are a bitch. Performance becomes completely unpredictable in more complex applications. And then error handling.... Destructors shouldn&#x27;t throw exceptions - and you don&#x27;t have any other choice than just catch them all and &#x27;log and forget&#x27; - which can be seriously problematic.<p>Both RAII and the explicit cleanup of resources have their advantages and serious disadvantages. In C++ you better use RAII, in GC&#x27;d language, use explicit cleanup. What is better depends on the language.<p>&gt; I kind of wonder if a preference for GC languages is in part responsible for the way distributed systems are typically designed these days -- namely, the emphasis on stateless servers, which avoids the need to do remote resource management (which is hard without RAII), at the expense of requiring a lot more machinery to make performant (e.g. complicated caching layers because all state changes have to hit storage which is sllloowwwwwww)<p>Don&#x27;t wonder, they&#x27;re not related at all. We have a few stateless services running that are written in C++. They are the only sane option once you start working beyond a certain scale - which is the point when you decide you need a distributed system. The reason for them being stateless is simple: nodes WILL fail. Hardware failures, power outages, line cuts, ... This is not the reason for &#x27;more machinery&#x27;. Resource cleanup is hardly a bottleneck? RAII does this for you, but the only difference with GC&#x27;d languages is that you need to do this cleanup yourself.<p>There are other reasons for having to add &#x27;more machinery&#x27; to make things performant: going for &#x27;easy&#x27; scripting languages to get things up and running in record time - which is important for startups to have something to show for as quickly as possible. Performance at that moment takes a back-seat, and it&#x27;s hard to go back. Micro-services are becoming a trend for this reason too - you can quickly write your services in &lt;slow hipster scripting language&gt;, get everything up &amp; running, identify your bottlenecks and optimize them. Just look at the upcoming trend there for &#x27;optimizing&#x27; distributed applications is to rewrite parts of your service in Go, which is a native compiled GC&#x27;d language. Easy to write, little memory overhead with decent execution speed, and designed to do concurrency well. Does it compete with C++? Not at all, but it gets things done that would be pretty damn annoying to do in C++ - and it does it with little memory and CPU overhead.<p>That - or going for some Java enterpricy application with tons of frameworks which eats up all your memory. Hello 32-core machine with 96Gig ram to generate some silly reports.",
+      "author": "koffiezet",
+      "created_at": "2015-07-10T09:32:20Z",
+      "story_title": "A Garbage Collector for C and C++",
+      "story_url": "http://www.hboehm.info/gc/",
+      "comment_url": "https://news.ycombinator.com/item?id=9863005",
+      "points": 0
+    },
+    {
+      "text": "Remote management works in some scenarios, but needs commitment from both the team and the manager to make it work. Additionally, the goals should be clearly defined and communicated, so that there are no surprises.<p>It is hard to make it work, but is very beneficial and can be a competitive advantage when you get it right. Hey, you can now hire top talent regardless of geographical boundaries!",
+      "author": "tatvamasi",
+      "created_at": "2013-03-14T04:32:48Z",
+      "story_title": "Ask HN: How far can you take a telecommute career?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=5373109",
+      "points": 0
+    },
+    {
+      "text": "I wonder what motivates apple to release features like RDMA which are purely useful for server clusters, while ignoring basic qol stuff like remote management or rack mount hardware. It\u2019s difficult to see it as a cohesive strategy.<p>Makes one wonder what apple uses for their own servers. I guess maybe they have some internal M-series server product they just haven\u2019t bothered to release to the public, and features like this are downstream of that?",
+      "author": "chis",
+      "created_at": "2025-12-18T23:52:13Z",
+      "story_title": "1.5 TB of VRAM on Mac Studio \u2013 RDMA over Thunderbolt 5",
+      "story_url": "https://www.jeffgeerling.com/blog/2025/15-tb-vram-on-mac-studio-rdma-over-thunderbolt-5",
+      "comment_url": "https://news.ycombinator.com/item?id=46320500",
+      "points": 0
+    },
+    {
+      "text": "The basics are not rock solid. Even a core feature such as remote management crashes and freezes every 5 minutes when you connect from a non-apple machine, many have reported this over years but Apple just does Apple. Safari is still atrocious when it comes to web api supports. The worst part is, with Apple, we do not know if these are intentional anti-competitive barriers or actual software bugs. I purchased a mac mini simply to compile apps via xcode and can say the core experience is MUCH more buggy than a fresh Windows or Ubuntu install.<p>Edit: Hard to call intentionally preventing support for web apis a power user thing. This creates more friction for basic users trying to use any web app.<p>Edit2: lol Apple PR must be all over this, went from +5 to -1 in a single refresh. Flagged for even criticizing what they intentionally break.",
+      "author": "MichealCodes",
+      "created_at": "2025-10-15T14:05:11Z",
+      "story_title": "Apple M5 chip",
+      "story_url": "https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/",
+      "comment_url": "https://news.ycombinator.com/item?id=45592780",
+      "points": 0
+    },
+    {
+      "text": "I don&#x27;t agree that it is harder than it used to be, unless you specifically mean there are a few more dialogs to hop through during install and initial setup which is annoying on recent versions. But you do this once, just like Windows UAP.<p>Apple sells remote management software* if you don&#x27;t want to buy your own KVM solution, it&#x27;s $79.99 but given that there are no per-user limits and it has been continually updated for ~20 years, I&#x27;d say it&#x27;s often overlooked in discussions of remotely managing Macs.<p>If you want a free solution, Tahoe w&#x2F; ssh FileVault unlock makes using a Mac as a server more useful than ever with a non-Apple VNC product of your choice.<p>* Mac App Store link: <a href=\"https:&#x2F;&#x2F;apps.apple.com&#x2F;us&#x2F;app&#x2F;apple-remote-desktop&#x2F;id409907375?mt=12\">https:&#x2F;&#x2F;apps.apple.com&#x2F;us&#x2F;app&#x2F;apple-remote-desktop&#x2F;id4099073...</a>",
+      "author": "leakycap",
+      "created_at": "2025-09-20T03:53:58Z",
+      "story_title": "Apple: SSH and FileVault",
+      "story_url": "https://keith.github.io/xcode-man-pages/apple_ssh_and_filevault.7.html",
+      "comment_url": "https://news.ycombinator.com/item?id=45310192",
+      "points": 0
+    },
+    {
+      "text": "Increasingly zero smart features isn&#x27;t one of the features of commercial displays. For instance, a lot of Samsungs want (but not require, as far as I know) you to use their VXT content and remote management system, including a mobile app to control calibration and they still run Tizen, like their consumer TVs. LG appears to be similar.  NEC might be better about this by making the smarts an optional module.  Hopefully all will be less onerous in their implementation of twiddling you with their smart features, but it is hard to get away from even in commercial displays now.",
+      "author": "jdboyd",
+      "created_at": "2025-08-22T07:14:58Z",
+      "story_title": "Ask HN: Non-Smart TV Recommendations?",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=44981781",
+      "points": 0
+    },
+    {
+      "text": "I\u2019ve been a part of the entire arc of offshored teams since the trend started in the late 90\u2019s early 00\u2019s. I\u2019ve never seen it work. The primary issue is and always has been time zone related. While it doesn\u2019t show to an accountant we do live on a sphere and there are implications to everyone. The solution is always to find some self contained effort for the remote centers but it never works because the entire company is pulling together and short of making the remote teams spin offs there\u2019s no way to disentangle dependencies. And at some level even if you could management has to work cross regionally which isolates them from their center of power in the home office time zone. The root is the company is asking you to make immense personal sacrifice so they can save money if the model were to work. There is no upside to anyone other than the remote management in this situation so they burn out quickly and still fail because literally no one else in the company cares in any meaningful way. It\u2019s unfair at its core and therefore fails.<p>The issues of quality and whatnot are at their core racist IMO but are made real because of the timezone issue. The norms and culture expected in the home time zones don\u2019t translate easily and result in an impedance mismatch and a different measure of \u201cgood.\u201d  Because the remote team is isolated and unempowered they always struggle to adopt the standard of the team and to some extent can\u2019t ever succeed in the quality space as it\u2019ll be an ever shifting goalpost whose reasoning is effectively hidden.  Then layer in the latent resentment on both sides and the whole situation is bound to fail, but the home teams have the advantage of being resident with the only management that matters.<p>I wish everyone involved would realize the experiment has failed. But CFOs are too powerful in most companies large enough to reasonably pull off outsourcing at all and the need for the CEO to please boards and investors who just operating off the financial statements and HBR white papers are too disconnected for why these efforts fail.<p>Unfortunately the current persecution of immigrants in the US will drive these arrangements more and more. Rather than on shoring local foreign talent with the collocated team, foreign talent will opt to avoid the fear society being birthed. This will lead to a strong incentive to follow talent to their home country leading to more imbalance in talent disoriented time zones.  Maybe this would require everyone to figure out the above issues but I seriously doubt it. I think it\u2019ll just make everyone less effective and not achieve anything positive for anyone.",
+      "author": "fnordpiglet",
+      "created_at": "2025-07-05T08:57:10Z",
+      "story_title": "OBBB signed: Reinstates immediate expensing for U.S.-based R&D",
+      "story_url": "https://www.kbkg.com/feature/house-passes-tax-bill-sending-to-president-for-signature",
+      "comment_url": "https://news.ycombinator.com/item?id=44471209",
+      "points": 0
+    },
+    {
+      "text": "I was part of a virtual team many years ago, before all these tools existed. I was the only one on the West Coast, not in a position to meet others face to face -- at least not more than once, for a conference I attended -- and was the newest to the group, younger than most of the others, etc. There were several dimensions in which I was an outlier for the group. Ultimately, it ended on something of a sour note. I was basically accused of being a &quot;traitor&quot; for doing my actual job. I and the person at the top had very different ideas about how things should be handled and my domain expertise was not really respected. (After my departure, the project that had benefited the most from my input kind of died back down again.)<p>I spend a lot of my time online and I have taken a lot of online college classes. When I had a job at BigCo, I got in the habit of emailing my questions to my immediate boss, whose role included answering technical questions. For various reasons, I was unable to master the art of catching her at her desk or whatever. Emailing worked better for me.<p>I and some of my teammates got transferred to a new team that initially did not have someone in the technical role she filled. Until the new team got their own technical lead, we were all still assigned to our old lead. Other teammates of mine who were used to having face-time with our lead were incredibly frustrated. My transition was quite smooth. I rarely needed face-time with her to get good results. I just continued emailing my questions as usual. I also was not particularly &quot;likable.&quot; I was quite ill at the time and not at my smoothest socially. I also just come from a more formal cultural background than the people I was surrounded by. I was not interested in being too schmoozy. In the short run, this seemed to hurt me a bit. But once I got transferred to a new team, it was to my benefit: Getting my questions answered had been a purely professional function, not something rooted in being friendly or whatever.<p>So I think there are good points on both sides of this argument. I see several really good comments here falling on either side. And I think the disconnect probably has to do with some social thing that can be fostered remotely but many people aren&#x27;t good at it. As we develop more online&#x2F;virtual&#x2F;long distance cultural practices, I think this will become less of a divide for some people.",
+      "author": "Mz",
+      "created_at": "2014-12-29T19:57:38Z",
+      "story_title": "How Paul Graham Is Wrong",
+      "story_url": "http://ma.tt/2014/12/how-paul-graham-is-wrong/",
+      "comment_url": "https://news.ycombinator.com/item?id=8811483",
+      "points": 0
+    },
+    {
+      "text": "Love this. Talent is all over the world. This is also why companies of the old style, non virtual offices, have multiple offices in some aspects.<p>New, distributed companies, such as github, 37 signals, small game companies etc, they will always have the best employees and even if an employee moves they are still actively on the team. For some industries like games, it might be the only way to gather all the people and skills needed as especially with games it is hard to find people in the same area with required skills.<p>Virtual teams lead to much less disruptive change to a team which leads to stronger teams. But like it is stated, all important communications need to be virtual and through that channel first, it will fail otherwise and some can&#x27;t do it. The world is big, cities are big, why destroy competitive success because it is to hard to coordinate?  Traffic, moving, costs (living&#x2F;goods&#x2F;travel) are all better suited for easy access and ultimately company survival with virtual teams.<p>The absolute best thing about virtual teams is it is all about delivery and getting things done.  Minimizing BS, time wasted and shipping product.<p>Virtual teams can come together for integrations, planning, celebrations and be as strong or stronger as physical logistical teams. It doesn&#x27;t work for all industries but in technology&#x2F;creative it can truly free up people to focus on work.  How many offices have you worked at that after a while actual productive work hours go down to 3-4 due to all the excess stuff, then you have to work at night or after hours just to keep up with all the wasted time at the office and travel and general life that pops up.  Virtual team are delivery first and that is the right way to be productive.",
+      "author": "drawkbox",
+      "created_at": "2013-06-25T02:52:12Z",
+      "story_title": "If you only hire in the Valley, you don\u2019t have the best talent",
+      "story_url": "http://pandodaily.com/2013/06/21/tom-preston-werner-if-you-only-hire-in-the-valley-you-dont-have-the-best-talent",
+      "comment_url": "https://news.ycombinator.com/item?id=5937233",
+      "points": null
+    },
+    {
+      "text": "True.  Reproduced below for convenience.  <a href=\"http://disq.us/8bqidj\" rel=\"nofollow\">http://disq.us/8bqidj</a><p>Dear Song, this is milton, CEO of VSee. I actually agree with you - we suck at marketing - and I am personally to blame for this. I did my PhD at Stanford on human factors of virtual team work via video. I never did any company before - and I have struggled a lot over the years learning how to do it - and to not disappoint my team (who works long hours). from my psychology background - almost the entire company is focused on making a great product - we have a lot of designers and great engineers and this is our singular focus (as you will see from using vsee).<p>For marketing - I am a complete dummy here - and I wish I know the secrets to do it well. I asked Anne, our writer, to write the vsee vs. competitor X articles since I get asked how is vsee different from X about 10 times a day. I was tired of repeating myself - and doing a bad job at it. So I asked Anne to write it down for our users. I was also pleasantly surprised that it is actually working for inbound marketing - we are now the top page for many of our competitors - they spent money on marketing - we ride their coattail :)<p>We actually love competition, why we are the ONLY company who lists all our competitors on our home page (see the bottom link). From my PhD days working on vsee by myself - I love competition since it pushes me to make a better product - and everybody wins.<p>One decision I do regret is not spending more time learning about marketing over the last few years. I spent quite a bit of time traveling and working in refugee camps - from Syria on the Iraq border to Africa to South East Asia. We got pulled into these projects since vsee requires less than half the bandwidth of Skype and has fast screen share - so refugees is now one of our biggest user segments. I have been to Africa 5 times and MidEast 6 times in the last few years - and when not going there - I spent most of my weekends working with developing countries from Egypt to Nepal to Gabon to use vsee for their telemedicine to virtual team work. If I didn't go to these refugee camps - I would have more time to learn about marketing - and vsee would be in a better shape. And I can always go work w/ refugees After vsee is successful.<p>Thanks for the thoughtful critique, with warmest regards,<p>Milton\nCEO\nVSee",
+      "author": "smalter",
+      "created_at": "2012-11-02T20:28:24Z",
+      "story_title": "How to fail at marketing",
+      "story_url": "http://blog.songz.me/how-to-fail-at-marketing/",
+      "comment_url": "https://news.ycombinator.com/item?id=4734585",
+      "points": 0
+    },
+    {
+      "text": "I will try to answer the questions, to best of my knowledge.\nI understand traditional outsourcing has been detrimental to product development, and probably worked well for business process outsourcing. At GeniTeam, with a focus on high-tech startup, the processes and models are totally different to traditional outsourcing firms. I believe a dozen success stories will definitely help people give the model a thought. \nHosting virtual team in Pakistan provided us with access to untapped skilled labor resources. With the recent surge in demand for skilled IT resources, startups won't be able to recruit resources within US; hence companies relying on innovative solutions to meet HR demands will get definitely get sustainable advantage. \nDespite the fact of my upbringing in Pakistan, the experience has been very good. The good universities in Pakistan e.g. LUMS, FAST, GIKI etc, builds basic problem solving skills, that can be applied across various problems. To instantiate the argument, I will share with you that our resources are working on ahead of curve technologies, i.e. Flex 2.0, Open Laszlo, Google Gears etc, for which it's even hard to find resources in USA. ",
+      "author": "hira_khan",
+      "created_at": "2007-08-19T04:03:52Z",
+      "story_title": "Want to do a startup with bootstrapping!",
+      "story_url": "http://geniteam.com",
+      "comment_url": "https://news.ycombinator.com/item?id=43993",
+      "points": 0
+    },
+    {
+      "text": "The current surge in demand for skilled resources has created another barrier to entry for high tech startup's. Startups , already constained with cash flows, find it hard to employee resources in office. GeniTeam (www.geniteam.com), specialize in working with high tech startups and provide software engineers, who work from offshore location , forming virtual team. \nThe company is focussing on web2.0 startups, but wants to expand to other area's as well. The company is already helping various startups develop their products using virtual team model.\n",
+      "author": "hira_khan",
+      "created_at": "2007-07-31T05:43:31Z",
+      "story_title": "A Solution for Startups",
+      "story_url": "http://www.geniteam.com",
+      "comment_url": "https://news.ycombinator.com/item?id=37847",
+      "points": 0
+    },
+    {
+      "text": "I have been using Debian GNU&#x2F;Linux since 2006.  Debian 3.1 Sarge was the first version I used.  The primary reason for choosing Debian back then was the large number of packages it had in its package repositories.  Its exceptional stability came as a bonus.<p>Over these 17 years, I have used Debian for frontend servers, backend servers, desktop computers, personal laptops, personal virtual machines, team virtual machines, etc.  I run my static HTML websites, Common Lisp web applications, ZNC IRC network bouncer, Exim4 MTA, Matrix-IRC bridging clients, etc. all on Debian.<p>I also spin up fresh new Debian VMs to serve as clean rooms for testing my open source projects and technical guides.  For example, when I published my &quot;Lisp in Vim&quot; article, Debian turned out to be a nice system to quickly install all the necessary packages and test out all the steps in my article thoroughly.  When I write a shell script to be used across a variety of shells, I run my test suite for the script on bash, ksh, zsh, dash, posh, and yash, all of which can be easily installed on Debian.<p>Debian has served me very well for a wide variety of activities ranging from things like software development and testing to personal digital chores like writing documents, presentations, splitting and merging PDFs, editing audio&#x2F;video files, document format conversions, editing photographs, etc. and even having fun, say by raytracing with POV-Ray, running vintage DOS games on DOSBox, or recording live music from my digital piano.  No matter what the nature of the problem is, the solution often begins with a simple &quot;apt-get install&quot; command.<p>In all these years, I have never ever faced any problem with dependency management or package installation in the stable branch.  Yes, the packages can sometimes begin to get old by a few years but the whole system remains outstandingly stable.  It is a great distribution for long running servers.  Debian is also quite good for a lean personal computing environment.  In my opinion, the Debian <i>stable</i> version sets the gold standard for stability in the world of Linux distributions.",
+      "author": "susam",
+      "created_at": "2023-08-20T10:53:16Z",
+      "story_title": "Debian is at the heart of the most successful Linux distros",
+      "story_url": "https://www.theregister.com/2023/08/17/debian_turns_30/",
+      "comment_url": "https://news.ycombinator.com/item?id=37197926",
+      "points": 0
+    },
+    {
+      "text": "&gt; The way to do DevOps is to fire all of the Ops and then tell all of the Devs that they are now doing DevOps<p>That&#x27;s slightly hyperbolic and I&#x27;d also argue that there&#x27;s a fundamental error there since you throw away all your platform operations.  Now you have dozens of operations engineers working in separate silos and no coordination and you&#x27;ve thrown away platform operations engineering.<p>What you really need to do is give all your developer teams pagers and point all their monitoring alerts at those pagers.  If they setup an oncall rotation of the developers for their own software or they panic and hire a small team of operations engineers and hand them the pager it doesn&#x27;t really matter.  Then you have the problems of coordinating platform ops engineering with the ops team members in the software teams.  Whoever handles Ops for the software teams acts as a kind of PM to interface with the centralized platform engineering roles which is responsible for coordinating across development teams to make things look consistent across the Enterprise.<p>The problem with the bad old ways was that software would write code and then toss if over the wall for operations to run, and all the shitty disk full pages and whatever other crashing software badness fell onto operations, and dev teams would each individually choose to ship software that was shitty to run and all the monitoring alerts would fall under a silo under a completely separate VP where they weren&#x27;t responsible for their ops metrics and would chose to work on features to deliver for their management.  Give the dev teams pagers and make them accurately feel the pain of running their software and then they can make choices about how much they want to abuse their own embedded operations people that they have to chat face to face with every morning at a standup.  If you then fire centralized ops, though, you wind up with dozens of different operational fiefdoms inside of one company with everyone repeating the same mistakes and nobody doing the exact same thing anywhere.<p>I learned that back in 2006 before &quot;DevOps&quot; was a &quot;word&quot; and I don&#x27;t know what you call it or if that is DevOps.<p>And it seems like Kubernetes is trying to be Conway&#x27;s law applied to that.  So you have DevOps embedded in Dev teams shipping containers which run on Kube clusters that provide compute as a service to the enterprise (often another company entirely) and the platform ops teams maintain those clusters.  Except now you&#x27;re entirely missing the communication that I outlined needed to happen between the operations virtual team composed of the platform ops and the embedded ops in every dev team.  SREs will claim they don&#x27;t need that any more and that old school SA operations is a dinosaur except that every now and then I see some SRE begging to know how to ship tcpdump to one of their containers to do some debugging and I know that they&#x27;re dirty little fucking liars...",
+      "author": "lamontcg",
+      "created_at": "2022-06-27T01:22:45Z",
+      "story_title": "DevOps is a failure",
+      "story_url": "https://leebriggs.co.uk/blog/2022/06/21/devops-is-a-failure",
+      "comment_url": "https://news.ycombinator.com/item?id=31889666",
+      "points": 0
+    },
+    {
+      "text": "Thanks, and good catch, I&#x27;ll change that<p>That&#x27;s a good use case, we&#x27;ve been having bi-weekly virtual team-building meeting that always feel awkward, I&#x27;d be curious if this could at all fill a niche like that. --camaraderie is hard to create virtually",
+      "author": "njswampdragon",
+      "created_at": "2020-06-10T03:40:58Z",
+      "story_title": "Show HN: Web app that makes conversations more fun",
+      "story_url": "https://www.outofcharacter.io",
+      "comment_url": "https://news.ycombinator.com/item?id=23473660",
+      "points": 0
+    },
+    {
+      "text": "The biggest problem with Remote culture is lack of exceedingly reliable communication.  It&#x27;s improved a little bit by things like Zoom lately, but we still need to work on integrated whiteboarding.   Crazy, I know..<p>Also, mixing remote &#x2F; onsite is hard because of politics.   I think to be effective in remote, it has to be all remote and everyone has to be mature.  Like netflix mature.   You know, if you don&#x27;t start producing at high velocity continuously and immediately, you get let go immediately.   This is because unless you are mature, you generally goof off when you don&#x27;t visibly see other people working hard.",
+      "author": "justonepost",
+      "created_at": "2015-07-15T15:55:08Z",
+      "story_title": "Work for a remote culture",
+      "story_url": "http://www.higginsninja.net/Blog/work-for-a-remote-culture/",
+      "comment_url": "https://news.ycombinator.com/item?id=9891997",
+      "points": null
+    },
+    {
+      "text": "I find that a remote culture is hard to build if half your office is remote and the other half is in the office.",
+      "author": "omouse",
+      "created_at": "2015-07-15T15:13:05Z",
+      "story_title": "Work for a remote culture",
+      "story_url": "http://www.higginsninja.net/Blog/work-for-a-remote-culture/",
+      "comment_url": "https://news.ycombinator.com/item?id=9891682",
+      "points": null
+    },
+    {
+      "text": "REMOTE - Help Scout, a help desk software company, is looking for a couple of engineers to join our team. 75% of the team is remote and we work hard to support a remote team culture. Please check out the job descriptions here:<p>Mobile Software Engineer - <a href=\"https:&#x2F;&#x2F;help-scout.workable.com&#x2F;jobs&#x2F;75879\" rel=\"nofollow\">https:&#x2F;&#x2F;help-scout.workable.com&#x2F;jobs&#x2F;75879</a><p>PHP Software Engineer - <a href=\"https:&#x2F;&#x2F;help-scout.workable.com&#x2F;jobs&#x2F;77887\" rel=\"nofollow\">https:&#x2F;&#x2F;help-scout.workable.com&#x2F;jobs&#x2F;77887</a>",
+      "author": "jgritman",
+      "created_at": "2015-07-01T18:49:35Z",
+      "story_title": "Ask HN: Who is hiring? (July 2015)",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9814241",
+      "points": null
+    },
+    {
+      "text": "REMOTE - Help Scout, a help desk software company, is looking for a Software Engineer (Java + Solr).  75% of the team is remote and we work hard to support a remote team culture.  Please check out the job description and apply here - <a href=\"https:&#x2F;&#x2F;help-scout.workable.com&#x2F;jobs&#x2F;51883\" rel=\"nofollow\">https:&#x2F;&#x2F;help-scout.workable.com&#x2F;jobs&#x2F;51883</a>",
+      "author": "jgritman",
+      "created_at": "2015-05-04T19:36:30Z",
+      "story_title": "Ask HN: Who is hiring? (May 2015)",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9488517",
+      "points": null
+    },
+    {
+      "text": "Remote - Help Scout, a help desk software company, is looking for a Software Engineer (Java + Solr).  75% of the team is remote and we work hard to support a remote team culture.  Please check out the job description and apply here - <a href=\"https:&#x2F;&#x2F;help-scout.workable.com&#x2F;jobs&#x2F;51883\" rel=\"nofollow\">https:&#x2F;&#x2F;help-scout.workable.com&#x2F;jobs&#x2F;51883</a>",
+      "author": "jgritman",
+      "created_at": "2015-04-02T20:14:23Z",
+      "story_title": "Ask HN: Who is hiring? (April 2015)",
+      "story_url": "",
+      "comment_url": "https://news.ycombinator.com/item?id=9312899",
+      "points": null
+    },
+    {
+      "text": "I've always worked remotely. The lifeblood of every company I've worked at or know that has remote team members is chat. IRC in my experience, though I hear google hangouts are becoming popular now too. When people \"get to work\", they say Hi to everyone in their team's channel. They say when they are going to/return from lunch to create virtual presence.<p>There should be at least one \"water cooler\" room where people are free to share youtube links or BS about non-work stuff. In short, the chat system becomes the virtual office. The team room becomes the virtual shared room where anyone can jump in on a conversation that interests them, or start one up casually.<p>The company MUST have a day to day internet communications based culture for a remote team member to be successful. If a team has a key remote member from the start it's easier. All remote teams are of course the easiest.<p>It's hard to add a remote member to a team that is used to being in the same offices. A lot of people will resist changing the entire culture for one \"new dev\". Office members will talk about a design problem at the physical water cooler instead of the virtual one. The on site team will go for beers together after instead of having a couple on a google hangout/skype video chat. The remote member will feel more like a contract dev assigned work than a creative member of the team. This is no good.<p>Where I've seen adding a remote member done successfully, requires management and team buy in of remote working. The manager/team lead should work a few days a week, or even a week a month, remotely. So should the other team members. After the team lead sees what it's like to be the lone person on speaker phone while everyone else is in the meeting room, you understand why if a remote member is in the meeting, everyone should be using skype/google hangout for it. The offices should become more of a shared coworking space that happens to have your company name on the door.<p>I myself prefer to work remotely. It's not for everybody or every company though. For a startup I think a remote culture from the beginning makes a lot of sense. Unless you require it to show off to investors/clients, skip the office. Have the cofounders work from home. Meet up atleast once every 3 months in real life for beverages and discussion. Talk on chat, every day. That's my thoughts.<p>One last thing worth mentioning, chat logs are great for when the new guy wants to understand a design decision. Why did we use $nosql instead of $nosql2? Here, read the logs from 6 months ago. For operations events (downtime etc) the timestamped chat logs are great for after action reviews. Can you brainstorm better in a physical room or a chat room? I've found the ability text chat gives you to allow everyone to talk at once, without talking over anyone, allows for discussion to proceed at a more rapid pace and more paths followed. This can be of course good and bad, such is life. :)",
+      "author": "jmccree",
+      "created_at": "2013-02-02T02:14:19Z",
+      "story_title": "Why We Still Believe in Working Remotely",
+      "story_url": "http://blog.stackoverflow.com/2013/02/why-we-still-believe-in-working-remotely/",
+      "comment_url": "https://news.ycombinator.com/item?id=5154823",
+      "points": null
+    },
+    {
+      "text": "Has there been anything written about AI &quot;intelligence&quot; from people well read in even the basic and foundational writings on epistemology? For example, I see a lot of people using Hume&#x27;s way of thinking about how knowledge is formed without addressing Kant&#x27;s fairly persuasive refutation of it in CPR and without addressing the dead end that is the resulting philosophical skepticism Hume espoused.<p>In this book, I see Hume cited in a misunderstanding of his thought, and Kant is only briefly mentioned for his metaphysical idealism rather than his epistemology, which is a legitimately puzzling to me. Furthermore, to refer to Kant&#x27;s transcendental idealism as &quot;solipsism&quot; is so mistaken that it&#x27;s actually shocking. Transcendental idealism has nothing whatsoever to do with &quot;solipsism&quot; and is really just saying that we (like LLMs!) don&#x27;t truly <i>understand</i> objects as &quot;things in themselves&quot; but rather form understanding of them via perceptions of them within time and space that we schematize and categorize into rational understandings of those objects.<p>Regarding Hume, the author brings up his famous is&#x2F;ought dichotomy and misrepresents it as Hume neatly separating statements and &quot;preferring&quot; descriptive ones. We&#x27;re now talking more about fact-value distinction because this is not talking about moral judgments but rather descriptive vs prescriptive statements, but I&#x27;ll ignore that because the two are so often combined. The author then comes to Hume&#x27;s <i>exact conclusion</i>, but thinks he is refuting Hume when he says:<p>&gt;While intuitive, the is&#x2F;ought dichotomy falls apart when we realize that models are not just inert matrices of numbers or Platonic ideas floating around in a sterile universe. Models are functions computed by living beings; they arguably define living beings. As such, they are always purposive, inherent to an active observer. Observers are not disinterested parties. Every \u201cis\u201d has an ineradicable \u201coughtness\u201d about it.<p>The author has also just restated a form of transcendental idealism right before dismissing Kant&#x27;s (and the very rigorously articulated &quot;more recent postmodern philosophers and critical theorists&quot;) transcendental idealism! He is able to deftly, if unconvincingly, hand wave it with:<p>&gt;We can mostly agree on a shared or \u201cobjective\u201d reality because we all live in the same universe. Within-species, our umwelten, and thus our models\u2014especially of the more physical aspects of the world around us\u2014are all virtually identical, statistically speaking. Merely by being alive and interacting with one another, we (mostly) agree to agree.<p>I think this bit of structuralism is where the actual solipsism is happening. Humanity&#x27;s rational comprehension of the world is actually very contingent. An example of this is the study that were done by Alexander Luria on remote peasant cultures and their capacity for hypothetical reasoning and logic in general. They turned out to be very different from &quot;our models&quot; [1]. But, even closer to home, I share the same town as people who believe in reiki healing to the extent that they are willing to pay for it.<p>But, more to the point, he has also simply rediscovered Hume&#x27;s idea, which I will quote:<p>&gt;In every system of morality, which I have hitherto met with, I have always remarked, that the author proceeds for some time in the ordinary way of reasoning, and establishes the being of a God, or makes observations concerning human affairs; when of a sudden I am surprised to find, that instead of the usual copulations of propositions, is, and is not, <i>I meet with no proposition that is not connected with an ought, or an ought not.</i><p>Emphasis mine. Hume&#x27;s point was that he thought descriptive statements always carry a prescriptive one hidden in their premise, and so that, in practice, &quot;is&quot; statements are always just &quot;ought&quot; statements.<p>Had the author engaged more actively with Hume&#x27;s writing, he would have come across Hume&#x27;s fork, related to this is-ought problem, and eventually settled on (what I believe to be) a much more important epistemological problem with regards to generative AI: the possibility of synthetic a priori knowledge. Kant provided a compelling argument in favor of the possibility of synthetic a priori knowledge, but I would argue that it does not apply to machines, as machines can &quot;know&quot; things only by reproducing the data they are trained with and lack the various methods of apperception needed to schematize knowledge due to a variety of reasons, but &quot;time&quot; being the foremost. LLMs don&#x27;t have a concept of &quot;time&quot;; every inference they make is independent, and transformers are just a great way to link them together into sequences.<p>I should point out that I&#x27;m not a complete AI skeptic. I think that it could be possible to have some hypothetical model that would simply use gen AI as its sensory layer and combine that with a reasoning component that makes logical inferences that more resemble the categories that Kant described being used to generate synthetic a priori knowledge. Such a machine would be capable of producing true new information rather than simply sampling an admittedly massive approximation of the joint probability of semiotics (be it tokens or images) and hoping that the approximation is well constructed enough to interpolate the right answer out. I would personally argue that the latter &quot;knowledge&quot;, when correct, is nothing more than persuasive Gettier cases.<p>Overall, I&#x27;m not very impressed with the author&#x27;s treatment of these thinkers. Some of the other stuff looks interesting, but I worry it&#x27;s a Gell-Mann amnesia effect to be too credulous, given that I have done quite a bit of primary source study on 19th century epistemology as a basis for my other study in newer writing in that area. The author&#x27;s background is in physics and engineering, so I have a slight suspicion that (since he used Hume&#x27;s thought related to moral judgments rather than knowledge), these are hazily remembered subjects from a rigorous ethics course he took at Princeton, but that is purely speculative on my part. I think he has reached a bit too far here.<p>1: <a href=\"https:&#x2F;&#x2F;languagelog.ldc.upenn.edu&#x2F;nll&#x2F;?p=481\" rel=\"nofollow\">https:&#x2F;&#x2F;languagelog.ldc.upenn.edu&#x2F;nll&#x2F;?p=481</a> (I am referring mostly to the section in blue here)",
+      "author": "viccis",
+      "created_at": "2025-10-25T05:19:47Z",
+      "story_title": "What is intelligence? (2024)",
+      "story_url": "https://whatisintelligence.antikythera.org/",
+      "comment_url": "https://news.ycombinator.com/item?id=45701516",
+      "points": 0
+    },
+    {
+      "text": "Or is it just very difficult to scale?<p>What people forget is that making a good remote culture requires both the right people and a ton of intentionality.  There are no unplanned interactions in the workplace that cause people to form more than a transactional relationship.",
+      "author": "AbstractH24",
+      "created_at": "2025-07-07T22:53:07Z",
+      "story_title": "OBBB signed: Reinstates immediate expensing for U.S.-based R&D",
+      "story_url": "https://www.kbkg.com/feature/house-passes-tax-bill-sending-to-president-for-signature",
+      "comment_url": "https://news.ycombinator.com/item?id=44495401",
+      "points": 0
+    },
+    {
+      "text": "For the last 4.5 years, my job has been half supporting sales as the tech person working with them and the client and half leading a team once the sale closes.  The teams and the customer are located all across the US. So I am definitely not one of the people who just wants to \u201ccode forever\u201d.  I\u2019ll hop on a plane for a business trip in a heartbeat and have no problem with schmoozing, business dinners, etc<p>I also have had experience delivering successful and unsuccessful projects.  If I did a retrospective of each, none had anything to do with whether the team was collocated.  While I\u2019ve only done consulting remotely, I have been a team lead at a product company in office prior to 2020.<p>I started working remotely and in consulting at the height of Covid in June 2020. It\u2019s just that too many people haven\u2019t learned how to evolve and work in a remote first culture.<p>Before the gate keeping starts, I\u2019m 50 and have been in the industry almost 30 years and I started in consulting when a job in the  cloud consulting department at AWS (full time direct hire) fell into my lap and now I\u2019m a \u201cstaff software architect\u201d at a third party consulting company.",
+      "author": "scarface_74",
+      "created_at": "2025-02-02T14:46:18Z",
+      "story_title": "Dell ends hybrid work policy, demands RTO despite remote work pledge",
+      "story_url": "https://www.theregister.com/2025/01/31/dell_ends_hybrid_work_policy/",
+      "comment_url": "https://news.ycombinator.com/item?id=42908950",
+      "points": 0
+    },
+    {
+      "text": "&gt;Converting an in-person culture to a remote culture can be hard and many companies haven&#x27;t done a good job.<p>The crux of it seems to be an inability to adapt then. Excuses or no excuse, that is the problem. Why are rewarding companies that aren&#x27;t adapting?<p>&gt;And onboarding and training new people is much harder remotely ... if you don&#x27;t actually have an onboarding process.<p>you hit the nail on the head here. This means <i>investing in your employees</i> and taking training &#x2F; onboarding seriously. Companies got too used to this being done by osmosis and effectively not having to pay for it. Again, seems like failure to adapt is at fault.<p>&gt;And third, it is that is much harder to gain visibility and micromanage a remote team.<p>Last thing in the world any good worker wants its to be micromanaged. To be honest, I ask, why do we want this?<p>&gt;New playbook, avoid or have an awkward conversation over a 30 minute 1:1 zoom, where you could be being recorded so nothing of consequence is said.<p>If you can&#x27;t say anything on the record of consequence I suspect whatever it is you&#x27;re saying shouldn&#x27;t be said at all. How is this bad? What on earth could be said before that can&#x27;t be said now?<p>&gt;New playbook: review salesforce data that you know is bullshit and are frustrated you can&#x27;t figure out why things aren&#x27;t like they used to be. Is it because all the new hires we brought on don&#x27;t seem to be productive? Did remote kill everyone&#x27;s mojo? Are my middle managers able to hold their team to account?<p>you&#x27;re measuring the wrong thing or otherwise not going about this productively to begin with. It seems like there is a lot of ineffective management going on here. Good vibes are meaningless, they simply make someone feel better perhaps, but you really think because some sales people are having a good time it means sales are good? I don&#x27;t think I&#x27;d rely on that, feels like a recipe for bad surprises.<p>Also, you could just talk to people, like before. There&#x27;s no rule against talking to people who work from home.<p>These examples all seem outdated on both sides, and not realistic to me. Seems like asking management to adapt is the real sin. Yet these same management types decry so much about everyone else getting accommodated. I remember a time when people said &#x27;businesses adapt or die&#x27;. Yet changing tides of the workforce, businesses don&#x27;t want to adapt, and are leveraging any power dynamic they have over labor to make sure they don&#x27;t have to.",
+      "author": "no_wizard",
+      "created_at": "2024-11-14T00:17:16Z",
+      "story_title": "Amazon Makes It Harder for Disabled Employees to Work from Home",
+      "story_url": "https://www.bloomberg.com/news/articles/2024-11-13/amazon-makes-it-harder-for-disabled-employees-to-work-from-home",
+      "comment_url": "https://news.ycombinator.com/item?id=42131742",
+      "points": 0
+    },
+    {
+      "text": "Why would a <i>manufacturing</i> company - who is clearly having <i>manufacturing problems</i> - pivot to a remote-first culture? What problem would that solve? It&#x27;s hard to build airplanes in your driveway, but I can&#x27;t say that I&#x27;ve tried.<p>That door-blowing-off thing wasn&#x27;t a design issue. &quot;It&#x27;s hard to forget to install the bolts when you&#x27;re working from home&quot; is a bit of a logical fallacy.",
+      "author": "wannacboatmovie",
+      "created_at": "2024-09-13T17:53:18Z",
+      "story_title": "Boeing workers vote to strike",
+      "story_url": "https://www.washingtonpost.com/business/2024/09/13/boeing-union-contract-strike/",
+      "comment_url": "https://news.ycombinator.com/item?id=41533487",
+      "points": 0
+    },
+    {
+      "text": "I actually agree with so much of what this article says, but I come to a slightly different conclusion.<p>I don&#x27;t think it&#x27;s about power, I think it&#x27;s about effort and risk. In a remote culture that works employees need different things than they do at an in person culture. Most executives know what works in an in person culture because they&#x27;ve been doing it for years or decades (clarification: &quot;what works&quot; doesn&#x27;t mean everyone loves their job, just that work is getting done and the business is making money). Switching to a remote culture requires them to learn new things, take risks, make mistakes, and possibly fail. Doing all those things takes time, effort, and money. On top of that, there really hasn&#x27;t been anything that definitively says how much more productive (if any) employees are in a remote culture. I&#x27;m know there are a few small case studies, but there doesn&#x27;t seem to be any industry wide consensus yet and it&#x27;s easy to look at those and say &quot;this doesn&#x27;t translate to how we work&quot;.<p>Everyone has someone they answer to and it&#x27;s hard to make the case that a company should step in to the unknown which may cost a company millions of dollars when they have a tried and true alternative (in office work). I&#x27;m absolutely certain remote work can work at scale, but I think there&#x27;s a catch 22 at these large companies. For remote work to work, it requires buy in and commitment from leadership, but no one wants to champion that at large companies because they don&#x27;t have proof that it can work.<p>I think you&#x27;ve got to look at remote work similar to the way the electric car has caught on. No big incumbent is going to lead the charge on this. Even the ones that are willing to try remote work long term will do it half-heartedly. It will only be once a smaller company adopts it fully and manages to grow into a large player will the tides really start to change. Once executives can point to another company of similar size and see tangible benefits that they&#x27;re missing out on will they really lean in to the idea of remote work.",
+      "author": "superfrank",
+      "created_at": "2023-10-31T16:31:45Z",
+      "story_title": "Return To Office is all about power",
+      "story_url": "https://werd.io/2023/return-to-office-is-all-about-power",
+      "comment_url": "https://news.ycombinator.com/item?id=38087435",
+      "points": 0
+    },
+    {
+      "text": "I&#x27;ve been through the hiring process at Canonical 6 months ago (wringer would be a more accurate term), all the way to 4 interviews with Mark Shuttleworth and an offer for a Director level position. I ended up passing because I didn&#x27;t want to manage in a 100% remote distributed culture, and to be perfectly honest with myself a senior IC position was more suited to my personality than a managerial one.<p>I think their process is intense but fair, and I believe them when they say they try hard to rid themselves of bias. I&#x27;d ditch the psychometric tests, but will give them the benefit of doubt when they say it correlates with job performance (Google&#x27;s also made that claim before).<p>Given how many people apply for jobs at Canonical, it&#x27;s to be expected there is a high level of attrition, and quite possible small errors in the resume or application end up disqualifying your application, specially for more junior hobs. I can understand your disappointment, but they can only work based on what you&#x27;ve sent them.",
+      "author": "fmajid",
+      "created_at": "2023-09-26T11:29:41Z",
+      "story_title": "How (not) to apply for a software job",
+      "story_url": "https://benhoyt.com/writings/how-to-apply/",
+      "comment_url": "https://news.ycombinator.com/item?id=37657715",
+      "points": 0
+    },
+    {
+      "text": "&gt; it&#x27;s very fucking challenging to run a group of people remotely.<p>It&#x27;s very fucking hard to take a relatively random group of people who are used to working together in person, throw them behind screens with little more support than Slack and Zoom, and try to manage them remotely.<p>It&#x27;s much easier to take a group of people used to pro-active written communication, &quot;if it&#x27;s not monitored then it doesn&#x27;t exist&quot;, async-first, <a href=\"https:&#x2F;&#x2F;nohello.net&#x2F;en&#x2F;\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;nohello.net&#x2F;en&#x2F;</a> , actual remote work culture, and manage them remotely.<p>See, management is about alignment, and alignment is about 80% culture and politics, very little about what actually needs to be done. If you hire people who culturally fit into remote work, you&#x27;ll have an easier time managing them. If you hire the opposite, it&#x27;ll be hell. And you can do about as much to change someone&#x27;s (work) cultural predisposition as you could change someone&#x27;s (personal identity) culture.",
+      "author": "solatic",
+      "created_at": "2023-08-13T18:11:10Z",
+      "story_title": "The elite's war on remote work has nothing to do with productivity",
+      "story_url": "https://www.okdoomer.io/heres-why-they-want-you-back-at-the-office-so-bad/",
+      "comment_url": "https://news.ycombinator.com/item?id=37112474",
+      "points": 0
+    },
+    {
+      "text": "Well, it was always true for EMs that you could have a junior dev quietly spinning their wheels and not asking for help. The difference is before you could sometimes <i>see</i> they were frustrated, and they could see <i>other people</i> asking for help and know that&#x27;s just part of how you work. If they can&#x27;t see it passively, you have to proactively show them.<p>You can and should still have those 10 second conversations. We&#x27;ve got Slack huddles, screen sharing, VSCode Live Share for more complex pairing... the tools are really good now.<p>That said, I tend to agree, a remote culture that doesn&#x27;t respect the need for teaching and mentoring is going to be bad at it.",
+      "author": "coffeefirst",
+      "created_at": "2023-08-04T17:05:57Z",
+      "story_title": "Remote work requires communicating more, but less frequently",
+      "story_url": "https://ben.balter.com/2023/08/04/remote-work-communicate-more-with-less/",
+      "comment_url": "https://news.ycombinator.com/item?id=37002747",
+      "points": 0
+    }
+  ]
+}
